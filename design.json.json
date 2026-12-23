@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "name": "Abyssal Gallery",
+    "version": "1.0.0",
+    "type": "design-system-profile",
+    "summary": "Cinematic, immersive underwater architecture. Each page section is a room in one futuristic exhibition space, with glass, bioluminescent glow, warm architectural light strips and elegant serif typography.",
+    "source_basis": "6 static 16:9 concept renders. Colors are sampled or estimated from them; sizes are estimates scaled to a 1920x1080 canvas. Fonts, motion, states, responsive and accessibility rules are recommendations, since static images cannot show them.",
+    "content_policy": "Visual language only. All copy, names, subjects and icons are placeholders supplied by the implementing project."
+  },
+
+  "ai_instructions": {
+    "role": "Use this file as the source of truth for any new page or component.",
+    "must": [
+      "Treat the page as a journey through connected rooms, one room per full-viewport section",
+      "Build in layers: background art, atmosphere effects, glass UI, live text",
+      "Render all text and controls as real DOM elements, never baked into images",
+      "Use tokens from this file instead of new hex values, sizes or fonts",
+      "Keep the cool-dominant, warm-accent lighting balance",
+      "Give every section one clear focal point and a floor plane that grounds the objects",
+      "Ask for content if it is not supplied; do not invent it"
+    ],
+    "never": [
+      "Flat solid or plain gradient section backgrounds with no depth",
+      "Opaque white cards or light-mode surfaces",
+      "Hard black drop shadows as the main depth cue",
+      "Heavy bold display headlines",
+      "More than one accent hue per card or exhibit",
+      "Sharp 0px corners",
+      "Cartoon or flat-vector illustration mixed with the photoreal 3D art"
+    ]
+  },
+
+  "design_style": {
+    "keywords": ["immersive", "cinematic", "underwater", "bioluminescent", "futuristic museum", "glassmorphism", "luxury", "calm", "spatial storytelling"],
+    "rendering": "Photoreal 3D, wide-angle interior, soft volumetric light, glossy reflections, high detail",
+    "mood": "Wonder, quiet depth, curiosity, premium",
+    "metaphor": {
+      "page": "a building",
+      "section": "a room or hall",
+      "content_item": "an exhibit, tank, pedestal or glass plaque",
+      "navigation": "walking deeper: doorways, curved paths, descending light"
+    }
+  },
+
+  "tokens": {
+    "color": {
+      "background": {"abyss": "#031221", "deep": "#04182A", "base": "#062B42", "water": "#09557C", "water_light": "#3A7898"},
+      "primary": {"cyan": "#5DC9EA", "cyan_bright": "#7FE6FF", "blue": "#0B78BD"},
+      "warm": {"gold": "#E8B978", "light_strip": "#FFD9A0", "highlight": "#FDDE67"},
+      "accent": {"violet": "#AE7BF2", "magenta": "#EF74BF", "coral": "#FF8A5B", "teal": "#4FE0C0", "alert_red": "#FE4B54"},
+      "text": {"primary": "#F4F1EA", "cool_white": "#EAF7FF", "secondary": "#C4DCE8", "on_glow": "#FFFFFF"},
+      "surface": {"glass_fill": "rgba(120,200,240,0.10)", "glass_fill_dark": "rgba(4,20,36,0.72)", "glass_border": "rgba(170,230,255,0.45)", "hairline": "rgba(220,240,255,0.35)"},
+      "usage_ratio": {"deep_blues": "70%", "cyan_glow": "18%", "warm_gold": "7%", "category_accents": "5%, may rise to 25% in category galleries"},
+      "category_accent_rule": "Assign one accent per exhibit and apply it to its glow, rim, icon and light spill. Order: cyan, violet, coral or magenta, teal, gold."
+    },
+    "typography": {
+      "families": {
+        "display_serif": "'Cormorant Garamond', 'Libre Caslon Display', Georgia, serif",
+        "body_serif": "'EB Garamond', 'Source Serif 4', Georgia, serif",
+        "ui_sans": "'Montserrat', 'Inter', system-ui, sans-serif"
+      },
+      "scale_at_1920": {
+        "hero_wordmark": {"family": "display_serif", "size": 84, "weight": 600, "tracking": "0.45em", "case": "uppercase", "glow": "soft"},
+        "section_title": {"family": "display_serif", "size": 68, "weight": 500, "tracking": "0.04em to 0.12em", "case": "uppercase"},
+        "statement": {"family": "display_serif", "size": 60, "weight": 500, "line_height": 1.15, "case": "sentence", "note": "Italic for personal or emotive lines, upright otherwise"},
+        "subheading": {"family": "display_serif", "size": 40, "weight": 500, "line_height": 1.25},
+        "card_title": {"family": "body_serif", "size": 24, "weight": 600, "line_height": 1.2, "align": "center"},
+        "body": {"family": "body_serif", "size": 20, "weight": 400, "line_height": 1.55, "max_width": "56ch"},
+        "eyebrow": {"family": "ui_sans or display_serif", "size": 20, "weight": 500, "tracking": "0.25em", "case": "uppercase"},
+        "meta_label": {"family": "ui_sans", "size": 16, "weight": 500, "tracking": "0.14em"},
+        "button": {"family": "ui_sans", "size": 16, "weight": 600, "tracking": "0.08em", "case": "uppercase"}
+      },
+      "alignment": "Centered for titles, plaques and calls to action"
+    },
+    "spacing_px": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+    "radius_px": {"tile": 12, "plaque": 16, "panel": 20, "pill": 999, "portal": "large arch or ellipse"},
+    "border": {"hairline": "1px solid rgba(220,240,255,0.35)", "glass": "1px solid rgba(170,230,255,0.45)", "active": "2px solid #7FE6FF"},
+    "glow": {
+      "soft": "0 0 12px rgba(127,230,255,0.35)",
+      "medium": "0 0 24px rgba(93,201,234,0.55)",
+      "strong": "0 0 8px #7FE6FF, 0 0 32px rgba(93,201,234,0.65), inset 0 0 16px rgba(127,230,255,0.25)",
+      "warm": "0 0 18px rgba(255,200,130,0.55)",
+      "text": "0 0 18px rgba(180,235,255,0.35), 0 2px 8px rgba(0,0,0,0.45)"
+    }
+  },
+
+  "lighting": {
+    "key": "Volumetric god rays falling from the water surface at top center",
+    "ambient": "Deep blue to cyan water light filling the room",
+    "practical": "Thin warm gold LED strips on floor paths, plinth bases, arches and columns",
+    "emissive": "Bioluminescent subjects and glass edges in the exhibit accent color",
+    "reflection": "Polished dark floor mirrors lights, with rippling caustic patterns",
+    "vignette": "Darker edges and foreground corners pull the eye to the center"
+  },
+
+  "spatial_composition": {
+    "canvas": "16:9, eye-level camera, wide angle, one-point perspective, strong bilateral balance",
+    "depth_layers": [
+      {"z": 0, "name": "far_water", "content": "Water, light rays, silhouettes of large and small ambient life", "treatment": "soft, low contrast, hazy"},
+      {"z": 1, "name": "architecture", "content": "Glass walls, domes, arches, metal ribs", "treatment": "curved, frames the content"},
+      {"z": 2, "name": "exhibits", "content": "Tanks, pedestals, plaques", "treatment": "sharp, glowing, main information"},
+      {"z": 3, "name": "floor", "content": "Reflective surface with concentric rings or curved light paths", "treatment": "leads eye to focal point"},
+      {"z": 4, "name": "foreground", "content": "Soft framing elements at bottom corners such as plants, rocks or furniture", "treatment": "darker, may be slightly blurred"}
+    ],
+    "vertical_zones": {"header": "8-32%", "content": "32-75%", "floor_and_footer": "75-100%"},
+    "safe_area": "Keep essential content in the central 80% width; edges are decorative",
+    "text_backdrop": "Place text over calm, dark water or on a glass plaque, never over busy detail"
+  },
+
+  "layout_patterns": {
+    "portal_hero": {
+      "use": "Landing section",
+      "structure": "Huge curved window behind a centered stack",
+      "stack_order": ["eyebrow flanked by short rules", "hero_wordmark", "role or descriptor line with middot separators", "small wave or emblem divider", "statement, max 2 lines", "meta_label keyword line", "primary and secondary pill buttons side by side"]
+    },
+    "pedestal_row": {
+      "use": "3-5 principles, values or steps",
+      "structure": "Title plaque at top center, then a gentle arc of equal glass cards, each standing on a lit circular pedestal holding a colored object",
+      "card_order": ["line icon", "short phrase, max 6 words", "accent object"]
+    },
+    "cylinder_gallery": {
+      "use": "4-6 skills or categories",
+      "structure": "Large centered title, glass cylinders in a semicircle, outer ones larger to create perspective, central floor medallion or walkway",
+      "exhibit_order": ["glowing subject symbolizing the category", "front-mounted plaque with icon and name", "lit base or small kiosk"]
+    },
+    "curved_exhibit_wall": {
+      "use": "Projects or case studies, up to 6",
+      "structure": "Numbered tanks along a receding curve; section title and subtitle set in a circular floor medallion",
+      "exhibit_order": ["header cap with 'EXHIBIT 0N' eyebrow and title", "themed diorama in its own accent color", "small console button with icon to open details"]
+    },
+    "closing_lounge": {
+      "use": "Contact or footer",
+      "structure": "Oval window with centered text, symmetrical furniture at both sides, circular floor line",
+      "stack_order": ["emblem with rules", "eyebrow", "statement", "body, max 2 lines", "short divider", "subheading call to action", "row of 4 square icon buttons", "credit line with side rules"]
+    }
+  },
+
+  "components": {
+    "glass_panel": {
+      "css": {"background": "linear-gradient(160deg, rgba(150,220,255,0.16), rgba(20,70,110,0.10))", "border": "1px solid rgba(170,230,255,0.45)", "border-radius": "20px", "backdrop-filter": "blur(10px) saturate(130%)", "box-shadow": "inset 0 1px 0 rgba(255,255,255,0.25), 0 0 24px rgba(93,201,234,0.25)"}
+    },
+    "title_plaque": {"base": "glass_panel", "padding": "32px 96px", "content": ["emblem icon between rules", "section_title", "one-line subtitle", "wave light line"], "shape": "rounded rectangle, optional raised center tab"},
+    "exhibit_plaque": {"background": "rgba(4,20,36,0.85)", "border": "1.5px solid #E8B978 or exhibit accent", "radius": "16px with notched or raised top edge", "content": ["line icon", "card_title"], "padding": "16px 24px"},
+    "button_primary": {"shape": "pill", "height": 60, "padding": "0 40px", "background": "rgba(6,50,75,0.65)", "border": "2px solid #7FE6FF", "shadow": "glow.strong", "content": "leading emblem, label, trailing arrow"},
+    "button_secondary": {"shape": "pill", "height": 54, "padding": "0 40px", "background": "rgba(4,24,42,0.55)", "border": "1px solid rgba(220,240,255,0.55)", "content": "leading line icon, label"},
+    "icon_button": {"size": 72, "radius": 12, "background": "rgba(6,45,70,0.55)", "border": "1px solid rgba(127,230,255,0.6)", "shadow": "glow.soft plus bright bottom edge", "icon_size": 32},
+    "cylinder_tank": {"structure": ["metal cap with lit rim", "transparent cylinder with vertical specular highlights", "glowing subject", "plaque", "metal plinth with warm or accent light ring"], "aspect_ratio": "about 1:2"},
+    "pedestal": {"shape": "low metal disc", "light": "front-facing warm strip and upward accent glow"},
+    "divider": {"variants": ["short rules flanking an eyebrow or emblem", "1px gradient line fading at both ends", "single glowing wave stroke"]},
+    "floor_medallion": {"shape": "ellipse in perspective", "border": "2px gold ring", "content": ["emblem", "section title", "uppercase subtitle"]},
+    "iconography": {"style": "thin outline, 1.5-2px stroke, rounded caps, monochrome white or accent", "suggested_library": "Lucide", "brand_icons": "Simple Icons"}
+  },
+
+  "interaction_and_motion": {
+    "status": "recommended",
+    "principle": "Slow, buoyant, continuous; nothing snaps or bounces",
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "durations_ms": {"hover": 250, "reveal": 800, "room_transition": 1200},
+    "ambient": ["slow drifting fish or particles, 20-60s loops", "rising bubbles", "floating subjects moving 8-16px over 6-8s", "shifting caustics and light rays", "gentle glow pulse, 4s"],
+    "states": {"hover": "lift 4px, glow one step stronger, border brighter", "focus_visible": "2px #7FE6FF outline with 3px offset", "active": "scale 0.98", "disabled": "40% opacity, no glow"},
+    "scroll": "Parallax between depth layers; crossfade with slight forward zoom between rooms",
+    "reduced_motion": "Disable parallax, zoom and ambient loops; keep short fades"
+  },
+
+  "responsive": {
+    "status": "recommended",
+    "desktop_min_1200": "Full room composition",
+    "tablet_768_1199": "Exhibits in 2-3 column grid, simplified architecture, lighter floor",
+    "mobile_below_768": "Single column or horizontal snap carousel; portrait background crop; plaques become DOM cards; drop foreground props; buttons full width",
+    "fluid_type": {"hero_wordmark": "clamp(2.25rem, 7vw, 5.25rem)", "section_title": "clamp(2rem, 5vw, 4.25rem)", "statement": "clamp(1.75rem, 4vw, 3.75rem)", "body": "clamp(1rem, 1.3vw, 1.25rem)"},
+    "mobile_tracking": "Reduce wordmark tracking to 0.2em to prevent wrapping"
+  },
+
+  "accessibility": {
+    "status": "recommended",
+    "rules": ["Text contrast at least 4.5:1, using a dark scrim where art is bright", "Minimum text size 14px; scale up small labels seen in wide compositions", "Touch targets at least 44px", "Icon-only buttons need aria-label", "Decorative art uses empty alt", "Never signal category by color alone"]
+  },
+
+  "implementation": {
+    "suggested_stack": ["React or Next.js", "Tailwind CSS with tokens as CSS variables", "Framer Motion or GSAP ScrollTrigger", "Three.js only if true 3D is required"],
+    "layer_strategy": "Pre-rendered AVIF/WebP background per room (no text), CSS or canvas atmosphere, absolutely positioned DOM exhibits using percentages over the art on desktop",
+    "css_variables": ":root{--abyss:#031221;--deep:#04182A;--water:#09557C;--cyan:#5DC9EA;--cyan-bright:#7FE6FF;--gold:#E8B978;--violet:#AE7BF2;--magenta:#EF74BF;--teal:#4FE0C0;--text:#F4F1EA;--text-2:#C4DCE8}",
+    "performance": ["Lazy-load rooms below the fold", "Limit backdrop-filter to a few panels", "Pause offscreen animation"]
+  },
+
+  "image_generation": {
+    "prompt_template": "Photoreal cinematic 3D render of a luxury futuristic underwater {room_type}, {layout_description}, vast curved glass with deep blue water and volumetric light rays, {themed_subjects}, polished reflective floor with caustics and thin warm gold light strips, cyan bioluminescent glow, {accent_colors} accents, symmetrical wide-angle eye-level view, calm negative space at {text_area}, 16:9, no text, no logos",
+    "negative_prompt": "text, letters, watermark, flat illustration, cartoon, daylight above water, cluttered center, harsh white lighting, distorted geometry",
+    "consistency": "Reuse the same materials, camera height, floor finish and lighting across all rooms"
+  },
+
+  "qa_checklist": [
+    "Does the section read as a room in the same building?",
+    "Is there one focal point and a grounded floor?",
+    "Are deep blues dominant with cyan glow and restrained gold?",
+    "Is all text live, legible and from the type scale?",
+    "Does it work on mobile and with reduced motion?"
+  ]
+}

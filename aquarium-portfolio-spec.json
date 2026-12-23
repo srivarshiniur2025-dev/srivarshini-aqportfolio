@@ -1,0 +1,9258 @@
+{
+ "metadata": {
+  "title": "Beneath the Surface",
+  "owner": "Srivarshini U R",
+  "specVersion": "1.0.0",
+  "created": "2026-12-23",
+  "units": {
+   "time": "seconds",
+   "distance": "metres",
+   "rotation": "degrees",
+   "colour": "hex",
+   "scrollProgress": "0..1"
+  },
+  "coordinateSystem": {
+   "handedness": "right",
+   "up": "+Y",
+   "forward": "-Z",
+   "rotationOrder": "XYZ Euler",
+   "spaces": {
+    "world": "global",
+    "roomLocal": "offset by scene.worldOrigin",
+    "tankLocal": "offset by tank base centre, in addition to room origin"
+   }
+  },
+  "sourceStatus": {
+   "basis": [
+    "master prompt sections 1-7 and the opening of section 8",
+    "six reference screenshots"
+   ],
+   "note": "The supplied prompt ends mid-sentence in section 8. Manta detail and everything from physics to acceptance criteria are designed proposals for owner review."
+  }
+ },
+ "portfolioContent": {
+  "owner": {
+   "name": "Srivarshini U R",
+   "heroWordmark": "Hi, I'm Srivarshini U R.",
+   "roles": [
+    "Artificial Intelligence and Machine Learning student",
+    "VIT Chennai"
+   ]
+  },
+  "hero": {
+   "eyebrow": "VIT Chennai",
+   "statement": [
+    "Building intelligent solutions.",
+    "Designing meaningful experiences."
+   ],
+   "intro": [
+    "I'm an Artificial Intelligence and Machine Learning student at VIT Chennai, passionate about developing AI-powered applications, building innovative products, and transforming creative ideas into real-world solutions.",
+    "I enjoy exploring the intersection of technology, design, and artificial intelligence — from intelligent systems to interactive digital experiences."
+   ],
+   "currently": "Currently: Exploring AI/ML, Full-Stack Development, and innovative engineering opportunities.",
+   "keywords": [],
+   "primaryCta": {
+    "label": "Explore My Work",
+    "action": "nav.projects"
+   },
+   "secondaryCta": {
+    "label": "Let's Connect",
+    "action": "nav.contact"
+   }
+  },
+  "about": {
+   "title": "Beyond the Code",
+   "subtitle": "A second-year B.Tech Artificial Intelligence and Machine Learning student at VIT Chennai.",
+   "paragraphs": [
+    "I'm a second-year B.Tech Artificial Intelligence and Machine Learning student at VIT Chennai with a strong interest in building technology that solves meaningful problems.",
+    "My journey involves experimenting with AI models, developing full-stack applications, exploring creative UI/UX, and participating in collaborative technical projects.",
+    "I believe great products are built through the combination of technical understanding, creative thinking, and continuous experimentation.",
+    "I'm always looking for opportunities to learn, build, collaborate, and challenge myself through internships, hackathons, and real-world projects."
+   ],
+   "principles": []
+  },
+  "whatIDo": {
+   "title": "Experience & Community",
+   "areas": [
+    {
+     "id": "do.w1",
+     "title": "CSI – Computer Society of India",
+     "icon": "users",
+     "exhibit": "student volunteer chamber",
+     "accent": "#5DC9EA",
+     "summary": "Student Volunteer | VIT Chennai. Assisted with participant registrations and coordination during technical events. Contributed to event execution and student engagement. Explored collaborative technical initiatives and frontend development."
+    },
+    {
+     "id": "do.w2",
+     "title": "Innovation Unbound",
+     "icon": "lightbulb",
+     "exhibit": "hackathon station",
+     "accent": "#E8B978",
+     "summary": "Participated in an innovation-focused environment, exploring creative problem-solving and technology-driven solutions."
+    },
+    {
+     "id": "do.w3",
+     "title": "Gemma Hackathon",
+     "icon": "brain",
+     "exhibit": "AI Career Copilot",
+     "accent": "#AE7BF2",
+     "summary": "Developed AI Career Copilot, an AI-powered career guidance platform integrating a generative AI model with a full-stack application."
+    }
+   ]
+  },
+  "projects": {
+   "title": "Featured Projects",
+   "subtitle": "",
+   "items": [
+    {
+     "id": "exhibit.p01",
+     "number": 1,
+     "title": "AI Career Copilot",
+     "summary": "An AI-powered career guidance platform that generates personalized learning roadmaps, evaluates skills, assists with resumes, and supports interview preparation.",
+     "stack": ["Next.js", "TypeScript", "FastAPI", "Gemma", "Python"],
+     "repoUrl": null,
+     "demoUrl": null,
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "exhibit.p02",
+     "number": 2,
+     "title": "Financial Fraud Intelligence Engine",
+     "summary": "An intelligent fraud detection project focused on identifying suspicious financial transactions through data analysis and machine learning.",
+     "stack": ["Python", "Machine Learning", "Data Analytics"],
+     "repoUrl": null,
+     "demoUrl": null,
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "exhibit.p03",
+     "number": 3,
+     "title": "Aadal Archive",
+     "summary": "A digital archive celebrating Bharatanatyam through a vintage-inspired visual experience influenced by traditional temple architecture and Indian cultural heritage.",
+     "stack": ["Web Development", "UI/UX", "Next.js"],
+     "repoUrl": null,
+     "demoUrl": null,
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "exhibit.p04",
+     "number": 4,
+     "title": "Kinograph",
+     "summary": "A cinematic movie discovery experience inspired by vintage cinema, editorial layouts, movie journals, and immersive genre-based visual storytelling.",
+     "stack": ["Next.js", "React", "TypeScript", "UI/UX"],
+     "repoUrl": null,
+     "demoUrl": null,
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "exhibit.p05",
+     "number": 5,
+     "title": "NrityaGlam AI",
+     "summary": "An AI-assisted Bharatanatyam makeup application concept combining facial landmark tracking, camera guidance, and makeup verification to support traditional dance makeup workflows.",
+     "stack": ["Python", "Computer Vision", "AI", "Facial Landmarks"],
+     "repoUrl": null,
+     "demoUrl": null,
+     "contentStatus": "suppliedByOwner"
+    }
+   ]
+  },
+  "technologyStack": {
+   "title": "My Technical Toolkit",
+   "categories": [
+    {
+     "id": "tech.t1",
+     "title": "Programming Languages",
+     "icon": "code",
+     "accent": "#5DC9EA",
+     "items": ["Python", "C", "C++", "Java"],
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "tech.t2",
+     "title": "AI & Machine Learning",
+     "icon": "brain",
+     "accent": "#AE7BF2",
+     "items": ["NumPy", "Pandas", "Scikit-learn", "TensorFlow", "PyTorch", "OpenCV", "Generative AI"],
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "tech.t3",
+     "title": "Web Development",
+     "icon": "app-window",
+     "accent": "#7FE6FF",
+     "items": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "FastAPI"],
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "tech.t4",
+     "title": "Tools & Technologies",
+     "icon": "layers",
+     "accent": "#EF74BF",
+     "items": ["Git & GitHub", "SQL", "Vercel"],
+     "contentStatus": "suppliedByOwner"
+    },
+    {
+     "id": "tech.t5",
+     "title": "Areas of Interest",
+     "icon": "palette",
+     "accent": "#4FE0C0",
+     "items": ["Artificial Intelligence", "Machine Learning", "Computer Vision", "Full-Stack Development", "UI/UX Design"],
+     "contentStatus": "suppliedByOwner"
+    }
+   ]
+  },
+  "drives": {
+   "title": "What I Love Building",
+   "items": [
+    {
+     "id": "drives.d1",
+     "text": "Intelligent Systems — Creating AI-powered applications that solve practical problems.",
+     "icon": "brain",
+     "accent": "#5DC9EA"
+    },
+    {
+     "id": "drives.d2",
+     "text": "Creative Experiences — Designing digital products that combine aesthetics with functionality.",
+     "icon": "palette",
+     "accent": "#EF74BF"
+    },
+    {
+     "id": "drives.d3",
+     "text": "Continuous Learning — Exploring emerging technologies, experimenting with new ideas, and improving through hands-on development.",
+     "icon": "trending-up",
+     "accent": "#E8B978"
+    },
+    {
+     "id": "drives.d4",
+     "text": "Collaboration — Working with people, sharing ideas, and turning ambitious concepts into working products.",
+     "icon": "users",
+     "accent": "#7FE6FF"
+    }
+   ]
+  },
+  "contact": {
+   "eyebrow": "",
+   "headline": "Have an Idea? Let's Build It.",
+   "body": "I'm open to AI/ML internships, software development opportunities, collaborative projects, and innovative technical challenges. Whether it's an exciting project, an internship opportunity, or simply a conversation about technology, I'd love to connect.",
+   "cta": "",
+   "links": [
+    {
+     "id": "link.github",
+     "label": "GitHub",
+     "url": "https://github.com/srivarshiniur2025-dev",
+     "status": "suppliedByOwner"
+    },
+    {
+     "id": "link.linkedin",
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/srivarshini-umashankar-2b9ba7376/",
+     "status": "suppliedByOwner"
+    },
+    {
+     "id": "link.email",
+     "label": "Email",
+     "url": "mailto:srivarshiniumashankar@gmail.com",
+     "status": "suppliedByOwner"
+    },
+    {
+     "id": "link.resume",
+     "label": "Resume",
+     "url": null,
+     "status": "pendingFromOwner"
+    }
+   ],
+   "credit": "Designed & developed by Srivarshini U R"
+  },
+  "emptyFieldRule": "Hide any control or field whose value is null or empty; never invent content"
+ },
+ "designSystem": {
+  "palette": {
+   "abyss": "#031221",
+   "oceanDeep": "#062B42",
+   "ocean": "#09557C",
+   "cyan": "#5DC9EA",
+   "cyanBright": "#7FE6FF",
+   "turquoise": "#4FE0C0",
+   "pearl": "#F4F1EA",
+   "champagneGold": "#E8B978",
+   "warmLed": "#FFD9A0",
+   "violet": "#AE7BF2",
+   "magenta": "#EF74BF",
+   "alertRed": "#FE4B54"
+  },
+  "typography": {
+   "display": "Cormorant Garamond",
+   "body": "EB Garamond",
+   "ui": "Montserrat",
+   "status": "lookalike recommendations",
+   "minBodyPx": 16
+  },
+  "materials": [
+   {
+    "id": "material.glass",
+    "type": "MeshPhysicalMaterial",
+    "color": "#BFE9FF",
+    "transmission": 0.94,
+    "roughness": 0.04,
+    "ior": 1.45,
+    "thicknessM": 0.12,
+    "opacity": 1.0
+   },
+   {
+    "id": "material.floor",
+    "type": "MeshReflectorMaterial",
+    "color": "#06202F",
+    "roughness": 0.18,
+    "metalness": 0.6,
+    "mirrorStrength": 0.55,
+    "causticShaderId": "shader.caustics"
+   },
+   {
+    "id": "material.metal",
+    "type": "MeshStandardMaterial",
+    "color": "#54626E",
+    "roughness": 0.28,
+    "metalness": 0.95
+   },
+   {
+    "id": "material.gold",
+    "type": "MeshStandardMaterial",
+    "color": "#E8B978",
+    "roughness": 0.3,
+    "metalness": 1.0
+   },
+   {
+    "id": "material.ledWarm",
+    "type": "emissive",
+    "color": "#FFD9A0",
+    "emissiveIntensity": 2.2
+   },
+   {
+    "id": "material.plaque",
+    "type": "MeshPhysicalMaterial",
+    "color": "#041424",
+    "opacity": 0.82,
+    "roughness": 0.2,
+    "borderColor": "#E8B978"
+   },
+   {
+    "id": "material.frost",
+    "type": "MeshPhysicalMaterial",
+    "color": "#96DCFF",
+    "transmission": 0.85,
+    "roughness": 0.35,
+    "opacity": 1.0
+   },
+   {
+    "id": "material.coral",
+    "type": "MeshStandardMaterial",
+    "color": "#EF74BF",
+    "roughness": 0.7,
+    "vertexColors": true,
+    "animationId": "anim.coral.sway"
+   },
+   {
+    "id": "material.rock",
+    "type": "MeshStandardMaterial",
+    "color": "#1F2935",
+    "roughness": 0.9,
+    "metalness": 0.0
+   },
+   {
+    "id": "material.waterSurface",
+    "type": "ShaderMaterial",
+    "color": "#09557C",
+    "shaderId": "shader.waterSurface"
+   }
+  ],
+  "uiRules": [
+   "content lives on objects inside the world",
+   "DOM overlay mirrors 3D text for accessibility",
+   "one accent per exhibit",
+   "no conventional rectangular project cards"
+  ]
+ },
+ "technologyStack": {
+  "framework": "Next.js (App Router)",
+  "language": "TypeScript, strict",
+  "rendering": [
+   "three",
+   "@react-three/fiber",
+   "@react-three/drei",
+   "@react-three/postprocessing"
+  ],
+  "animation": {
+   "gsap": "camera, scroll and 3D timelines (with ScrollTrigger)",
+   "framer-motion": "DOM overlay only",
+   "useFrame": "creature simulation"
+  },
+  "state": "zustand",
+  "shaders": "GLSL",
+  "audio": "howler",
+  "versionRule": "install latest mutually compatible stable releases and pin them in the lockfile"
+ },
+ "worldConfiguration": {
+  "layout": "six rooms descending along -Z, joined by sealed glass tunnels",
+  "roomSpacingM": 130,
+  "depthStepM": 12,
+  "cameraHeightRangeM": [
+   1.5,
+   6
+  ],
+  "clip": {
+   "near": 0.1,
+   "far": 160
+  },
+  "volumeRule": "visitor and camera only in dry volumes and tunnels; creatures only in water volumes or tanks",
+  "tanks": [
+   {
+    "id": "tank.w1",
+    "sceneId": "scene.what",
+    "basePosition": [
+     -7.4,
+     0,
+     -3
+    ],
+    "innerRadiusM": 1.53,
+    "heightM": 5.2,
+    "accent": "#5DC9EA",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.w2",
+    "sceneId": "scene.what",
+    "basePosition": [
+     -2.7,
+     0,
+     -6
+    ],
+    "innerRadiusM": 1.53,
+    "heightM": 5.2,
+    "accent": "#0B78BD",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.w3",
+    "sceneId": "scene.what",
+    "basePosition": [
+     2.7,
+     0,
+     -6
+    ],
+    "innerRadiusM": 1.53,
+    "heightM": 5.2,
+    "accent": "#EF74BF",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.w4",
+    "sceneId": "scene.what",
+    "basePosition": [
+     7.4,
+     0,
+     -3
+    ],
+    "innerRadiusM": 1.53,
+    "heightM": 5.2,
+    "accent": "#E8B978",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p01",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     -9.71,
+     0,
+     -2.16
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#5DC9EA",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p02",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     -6.65,
+     0,
+     -5.76
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#FE4B54",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p03",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     -2.36,
+     0,
+     -7.74
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#C23040",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p04",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     2.36,
+     0,
+     -7.74
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#E8B978",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p05",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     6.65,
+     0,
+     -5.76
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#0B78BD",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.p06",
+    "sceneId": "scene.projects",
+    "basePosition": [
+     9.71,
+     0,
+     -2.16
+    ],
+    "innerRadiusM": 1.6,
+    "heightM": 5.4,
+    "accent": "#4FE0C0",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t1",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     -8.6,
+     0,
+     -1.5
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#5DC9EA",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t2",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     -4.3,
+     0,
+     -5.65
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#AE7BF2",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t3",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     0,
+     0,
+     -6.8
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#7FE6FF",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t4",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     4.3,
+     0,
+     -5.65
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#EF74BF",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t5",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     8.6,
+     0,
+     -1.5
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#4FE0C0",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   },
+   {
+    "id": "tank.t6",
+    "sceneId": "scene.tech",
+    "basePosition": [
+     8.6,
+     0,
+     -1.5
+    ],
+    "innerRadiusM": 1.33,
+    "heightM": 6.0,
+    "accent": "#AE7BF2",
+    "waterVolume": "cylinder, separate from room dry volume",
+    "materialId": "material.glass"
+   }
+  ],
+  "toneMapping": "ACESFilmic",
+  "exposure": 1.05,
+  "colourSpace": "sRGB",
+  "tankRule": "each tank cylinder is a solid obstacle subtracted from the room dry volume"
+ },
+ "assetManifest": {
+  "models": [
+   {
+    "id": "asset.model.humpback",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "14 m humpback whale with throat grooves and long pectorals",
+    "maxTriangles": 45000,
+    "rig": "spine, fluke, pectoral, jaw bones",
+    "requiredClips": [
+     "swim"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.shark",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "2.2 m reef shark",
+    "maxTriangles": 18000,
+    "rig": "spine chain, fins",
+    "requiredClips": [
+     "cruise",
+     "turn"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.tropicalFish",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "0.25 m reef fish, 4 colour variants in one atlas",
+    "maxTriangles": 600,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.clownfish",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "0.12 m clownfish",
+    "maxTriangles": 900,
+    "rig": "3-bone spine",
+    "requiredClips": [
+     "swim"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.jellyfish",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "0.8 m bell, separate tentacle strips with UV v from root to tip",
+    "maxTriangles": 2500,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.manta",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "4.5 m wingspan manta ray",
+    "maxTriangles": 9000,
+    "rig": "wing and tail chains",
+    "requiredClips": [
+     "glide"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.turtle",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "1.3 m sea turtle",
+    "maxTriangles": 12000,
+    "rig": "head and four flippers",
+    "requiredClips": [
+     "paddle",
+     "glide"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.betta",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "1.1 m stylised betta with long veil fins",
+    "maxTriangles": 16000,
+    "rig": "spine and fin roots",
+    "requiredClips": [
+     "hover"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.octopus",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "1.4 m octopus with 8 IK-ready arms",
+    "maxTriangles": 22000,
+    "rig": "8 arm chains plus mantle",
+    "requiredClips": [
+     "idle"
+    ],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.coralSet",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "set of 8 branching, plate and tube corals",
+    "maxTriangles": 6000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.rockSet",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "set of 6 reef rocks",
+    "maxTriangles": 1500,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.kelp",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "kelp and seagrass clumps",
+    "maxTriangles": 800,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.sofa",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "curved lounge sofa",
+    "maxTriangles": 5000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.kiosk",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "angled touch console",
+    "maxTriangles": 2500,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.station",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "multi-tier underwater station with pipes",
+    "maxTriangles": 14000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.puzzleCube",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "3x3 jigsaw-faced gold cube with separable layers",
+    "maxTriangles": 4000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.brain",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "wireframe neural brain",
+    "maxTriangles": 8000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.cinema",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "curtain, projector, reels, screen, seat rows",
+    "maxTriangles": 18000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.dancer",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "golden classical dancer statue with temple arch and lotuses",
+    "maxTriangles": 20000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.desktop",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "floating screen, window panes and dock",
+    "maxTriangles": 2000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   },
+   {
+    "id": "asset.model.habitats",
+    "type": "glb",
+    "availability": "pending",
+    "url": null,
+    "description": "three domed habitats with connecting tubes",
+    "maxTriangles": 12000,
+    "rig": "none",
+    "requiredClips": [],
+    "compression": "Draco or Meshopt geometry, KTX2 textures",
+    "forwardAxis": "-Z",
+    "unitScale": "1 unit = 1 m",
+    "licence": "must permit web distribution"
+   }
+  ],
+  "textures": [
+   {
+    "id": "asset.tex.causticNoise",
+    "description": "tileable noise",
+    "availability": "pending",
+    "url": null,
+    "sizePx": 512
+   },
+   {
+    "id": "asset.tex.particleSprite",
+    "description": "soft round sprite",
+    "availability": "pending",
+    "url": null,
+    "sizePx": 64
+   },
+   {
+    "id": "asset.tex.envHdri",
+    "description": "dim blue interior environment map",
+    "availability": "pending",
+    "url": null,
+    "sizePx": 1024
+   },
+   {
+    "id": "asset.tex.techIcons",
+    "description": "icon atlas built from owner's technology list",
+    "availability": "pending",
+    "url": null,
+    "sizePx": 1024
+   }
+  ],
+  "fonts": [
+   {
+    "id": "asset.font.display",
+    "family": "Cormorant Garamond",
+    "source": "Google Fonts, self-hosted with next/font",
+    "availability": "pending"
+   },
+   {
+    "id": "asset.font.body",
+    "family": "EB Garamond",
+    "source": "Google Fonts, self-hosted with next/font",
+    "availability": "pending"
+   },
+   {
+    "id": "asset.font.ui",
+    "family": "Montserrat",
+    "source": "Google Fonts, self-hosted with next/font",
+    "availability": "pending"
+   }
+  ],
+  "fallbackRule": "while a model is pending, render a low-poly procedural stand-in with the same bounds, pivot and animation parameters"
+ },
+ "globalAnimationSystem": {
+  "clock": "single useFrame delta, clamped to 0.05",
+  "rule": "creature time never depends on scroll or camera; only document visibility or the visitor's pause control stops it",
+  "randomSeed": 20261223,
+  "phaseOffsets": "per instance from seeded random",
+  "blendDefaultSec": 1.2,
+  "animations": [
+   {
+    "id": "anim.whale.fluke",
+    "target": "species.humpback",
+    "trigger": "onSceneActive",
+    "durationSec": 7.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "verticalOscillation",
+     "axis": "pitch",
+     "amplitudeDeg": 14,
+     "phaseLagAlongSpineDeg": 70
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.whale.body",
+    "target": "species.humpback",
+    "trigger": "onSceneActive",
+    "durationSec": 7.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "spineWave",
+     "axis": "vertical",
+     "amplitudeM": 0.35,
+     "wavelengthM": 18
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.whale.pectoral",
+    "target": "species.humpback",
+    "trigger": "onSceneActive",
+    "durationSec": 11.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rotation",
+     "bones": [
+      "pectoral_L",
+      "pectoral_R"
+     ],
+     "amplitudeDeg": [
+      8,
+      3,
+      12
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.whale.head",
+    "target": "species.humpback",
+    "trigger": "onSceneActive",
+    "durationSec": 14.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rotation",
+     "bones": [
+      "head"
+     ],
+     "pitchDeg": 3,
+     "yawDeg": 2
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.whale.bank",
+    "target": "species.humpback",
+    "trigger": "onPathCurvatureAbove0.02",
+    "durationSec": 4.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rollFromPathCurvature",
+     "maxRollDeg": 12,
+     "smoothingSec": 4.0
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.shark.tail",
+    "target": "species.shark",
+    "trigger": "onSceneActive",
+    "durationSec": 1.8,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "lateralOscillation",
+     "amplitudeDeg": 18,
+     "spineWavelengthM": 3.2
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "frequency x1.25 during approaching state"
+   },
+   {
+    "id": "anim.shark.fins",
+    "target": "species.shark",
+    "trigger": "onSceneActive",
+    "durationSec": 3.6,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rotation",
+     "bones": [
+      "pectoral_L",
+      "pectoral_R",
+      "dorsal"
+     ],
+     "amplitudeDeg": [
+      4,
+      0,
+      6
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "pectorals dip 10deg in turning state"
+   },
+   {
+    "id": "anim.fish.tail",
+    "target": "species.tropical",
+    "trigger": "onSceneActive",
+    "durationSec": 0.45,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "vertexSineWave",
+     "shaderId": "shader.fishSwim",
+     "amplitudeBodyLengths": 0.08
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "frequency x1.8 while fleeing"
+   },
+   {
+    "id": "anim.fish.fins",
+    "target": "species.tropical",
+    "trigger": "onSceneActive",
+    "durationSec": 0.6,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "vertexFlutter",
+     "shaderId": "shader.fishSwim",
+     "amplitudeBodyLengths": 0.02
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "amplitude x1.5 while hovering"
+   },
+   {
+    "id": "anim.fish.formation",
+    "target": "species.tropical",
+    "trigger": "randomTimer45to90Sec",
+    "durationSec": 9.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "vortexSteering",
+     "radiusM": 4,
+     "angularSpeedDegPerSec": 40,
+     "blendSec": 2.5
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "cancelled by pointer or predator"
+   },
+   {
+    "id": "anim.clown.hover",
+    "target": "species.clownfish",
+    "trigger": "onSceneActive",
+    "durationSec": 2.4,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "bob",
+     "amplitudeM": 0.06,
+     "yawDeg": 25
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "darts into coral when pointer within 1.5m"
+   },
+   {
+    "id": "anim.jelly.pulse",
+    "target": "species.jellyfish",
+    "trigger": "onSceneActive",
+    "durationSec": 3.2,
+    "delaySec": 0,
+    "easing": "power2.inOut",
+    "movement": {
+     "type": "bellContraction",
+     "shaderId": "shader.jellyfish",
+     "radialScale": [
+      1.0,
+      0.78
+     ],
+     "heightScale": [
+      1.0,
+      1.18
+     ],
+     "contractFraction": 0.35
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "amplitude x1.15 and frequency x0.85 when selected"
+   },
+   {
+    "id": "anim.jelly.tentacle",
+    "target": "species.jellyfish",
+    "trigger": "onSceneActive",
+    "durationSec": 6.4,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "verletChain",
+     "segments": 16,
+     "damping": 0.92,
+     "currentInfluence": 1.0
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "pointer adds 0.3 m/s local current within 2m"
+   },
+   {
+    "id": "anim.jelly.drift",
+    "target": "species.jellyfish",
+    "trigger": "onSceneActive",
+    "durationSec": 12.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "buoyantDrift",
+     "verticalM": 0.7,
+     "horizontalM": 0.35,
+     "noiseFrequencyHz": 0.08
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "neighbours repel to 2.5m from a selected jellyfish"
+   },
+   {
+    "id": "anim.jelly.glow",
+    "target": "species.jellyfish",
+    "trigger": "onSceneActive",
+    "durationSec": 3.2,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "emissivePulse",
+     "intensity": [
+      0.6,
+      1.4
+     ],
+     "syncWith": "anim.jelly.pulse"
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "peak intensity 2.6 when selected"
+   },
+   {
+    "id": "anim.manta.flap",
+    "target": "species.manta",
+    "trigger": "onSceneActive",
+    "durationSec": 5.5,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "travellingWingWave",
+     "tipAmplitudeM": 0.9,
+     "rootAmplitudeM": 0.1,
+     "spanPhaseLagDeg": 60
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.manta.bank",
+    "target": "species.manta",
+    "trigger": "onPathCurvatureAbove0.03",
+    "durationSec": 3.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rollFromPathCurvature",
+     "maxRollDeg": 22,
+     "tailFollowDelaySec": 0.4
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.turtle.flipper",
+    "target": "species.turtle",
+    "trigger": "onSceneActive",
+    "durationSec": 3.8,
+    "delaySec": 0,
+    "easing": "power1.inOut",
+    "movement": {
+     "type": "rowingStroke",
+     "frontAmplitudeDeg": 35,
+     "rearAmplitudeDeg": 12,
+     "powerStrokeFraction": 0.4
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "glides without stroke for 2s after a close pass"
+   },
+   {
+    "id": "anim.octopus.arms",
+    "target": "species.octopus",
+    "trigger": "onSceneActive",
+    "durationSec": 8.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "ikChainCurl",
+     "arms": 8,
+     "segmentsPerArm": 14,
+     "amplitudeDeg": 16
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "two front arms rotate the puzzle cube when selected"
+   },
+   {
+    "id": "anim.octopus.breathe",
+    "target": "species.octopus",
+    "trigger": "onSceneActive",
+    "durationSec": 4.2,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "mantleScale",
+     "range": [
+      1.0,
+      1.07
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "chromatophore shift to gold over 0.8s on hover"
+   },
+   {
+    "id": "anim.betta.finflow",
+    "target": "species.betta",
+    "trigger": "onSceneActive",
+    "durationSec": 5.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "clothLikeVertexFlow",
+     "amplitudeM": 0.22,
+     "noiseScale": 1.6
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "fins flare to 1.3 scale when selected"
+   },
+   {
+    "id": "anim.betta.body",
+    "target": "species.betta",
+    "trigger": "onSceneActive",
+    "durationSec": 2.2,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "spineWave",
+     "axis": "lateral",
+     "amplitudeM": 0.04
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "turns to face pointer, max yaw 35deg"
+   },
+   {
+    "id": "anim.coral.sway",
+    "target": "group.coral",
+    "trigger": "onSceneActive",
+    "durationSec": 7.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "vertexSway",
+     "amplitudeM": 0.06,
+     "heightWeighted": true
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "amplitude x2 for 1.5s when pointer passes"
+   },
+   {
+    "id": "anim.water.surface",
+    "target": "material.waterSurface",
+    "trigger": "onSceneActive",
+    "durationSec": 20.0,
+    "delaySec": 0,
+    "easing": "none",
+    "movement": {
+     "type": "gerstnerWaves",
+     "shaderId": "shader.waterSurface",
+     "amplitudeM": 0.18,
+     "wavelengthM": 5
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.caustics",
+    "target": "material.floor",
+    "trigger": "onSceneActive",
+    "durationSec": 16.0,
+    "delaySec": 0,
+    "easing": "none",
+    "movement": {
+     "type": "uvScroll",
+     "shaderId": "shader.caustics",
+     "velocityUVPerSec": [
+      0.02,
+      0.013
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.godrays",
+    "target": "light.godrays",
+    "trigger": "onSceneActive",
+    "durationSec": 18.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "rayIntensityNoise",
+     "shaderId": "shader.godRays",
+     "intensity": [
+      0.55,
+      0.9
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "dimmed to 0.25 under whale shadow"
+   },
+   {
+    "id": "anim.medallion.glow",
+    "target": "object.medallion",
+    "trigger": "onSceneActive",
+    "durationSec": 4.0,
+    "delaySec": 0,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "emissivePulse",
+     "intensity": [
+      0.8,
+      1.2
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "pingpong",
+     "seamless": true
+    },
+    "interactionResponse": "intensity 1.6 on hover"
+   },
+   {
+    "id": "anim.cube.rotate",
+    "target": "object.what.puzzleCube",
+    "trigger": "onSceneActive",
+    "durationSec": 24.0,
+    "delaySec": 0,
+    "easing": "none",
+    "movement": {
+     "type": "rotation",
+     "deltaDeg": [
+      0,
+      360,
+      0
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "layers twist 90deg over 0.6s on click"
+   },
+   {
+    "id": "anim.reel.spin",
+    "target": "object.projects.filmReels",
+    "trigger": "onSceneActive",
+    "durationSec": 6.0,
+    "delaySec": 0,
+    "easing": "none",
+    "movement": {
+     "type": "rotation",
+     "deltaDeg": [
+      0,
+      0,
+      360
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "speed x3 while exhibit.p03 active"
+   },
+   {
+    "id": "anim.dancer.turn",
+    "target": "object.projects.dancer",
+    "trigger": "onSceneActive",
+    "durationSec": 30.0,
+    "delaySec": 0,
+    "easing": "none",
+    "movement": {
+     "type": "turntable",
+     "deltaDeg": [
+      0,
+      360,
+      0
+     ]
+    },
+    "loop": {
+     "enabled": true,
+     "mode": "repeat",
+     "seamless": true
+    },
+    "interactionResponse": "lotus petals open over 1.2s while exhibit.p04 active"
+   },
+   {
+    "id": "anim.title.emerge",
+    "target": "object.hero.title",
+    "trigger": "onLoadingComplete",
+    "durationSec": 1.8,
+    "delaySec": 0.3,
+    "easing": "power3.out",
+    "movement": {
+     "type": "depthRise",
+     "from": [
+      0,
+      -0.6,
+      -2
+     ],
+     "to": [
+      0,
+      0,
+      0
+     ],
+     "blurPx": [
+      12,
+      0
+     ]
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "none"
+   },
+   {
+    "id": "anim.exhibit.popout",
+    "target": "group.projectTanks",
+    "trigger": "onExhibitSelect",
+    "durationSec": 1.2,
+    "delaySec": 0,
+    "easing": "power3.inOut",
+    "movement": {
+     "type": "translateToCamera",
+     "forwardM": 2.0,
+     "scale": [
+      1.0,
+      1.15
+     ],
+     "othersDimTo": 0.35
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "reverses in 0.9s on close"
+   },
+   {
+    "id": "anim.panel.unfold",
+    "target": "object.infoPanel",
+    "trigger": "onExhibitSelect",
+    "durationSec": 0.7,
+    "delaySec": 0.5,
+    "easing": "back.out(1.2)",
+    "movement": {
+     "type": "hingeUnfold",
+     "rotationDeg": [
+      -85,
+      0,
+      0
+     ],
+     "scaleY": [
+      0,
+      1
+     ]
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "folds closed in 0.4s on close"
+   },
+   {
+    "id": "anim.fraud.pulse",
+    "target": "light.fraudRed",
+    "trigger": "onExhibitSelect:exhibit.p02",
+    "durationSec": 1.4,
+    "delaySec": 0,
+    "easing": "expo.out",
+    "movement": {
+     "type": "lightPulse",
+     "color": "#FE4B54",
+     "intensity": [
+      0,
+      6,
+      1.5
+     ]
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "holds 1.5 until close; static tint when reduced motion"
+   },
+   {
+    "id": "anim.fraud.sharkPass",
+    "target": "object.projects.fraudShark",
+    "trigger": "onExhibitSelect:exhibit.p02",
+    "durationSec": 6.0,
+    "delaySec": 0.6,
+    "easing": "sine.inOut",
+    "movement": {
+     "type": "splinePass",
+     "pathId": "path.shark.fraudPass"
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "resumes patrol after pass"
+   },
+   {
+    "id": "anim.jelly.select",
+    "target": "species.jellyfish",
+    "trigger": "onTechSelect",
+    "durationSec": 1.6,
+    "delaySec": 0,
+    "easing": "power2.inOut",
+    "movement": {
+     "type": "approachGlass",
+     "forwardM": 0.9,
+     "bellScale": 1.12,
+     "iconOrbitRadiusM": 1.4,
+     "iconOrbitPeriodSec": 14
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "returns to drift over 2s on dismiss"
+   },
+   {
+    "id": "anim.plaque.hover",
+    "target": "group.plaques",
+    "trigger": "onPointerEnter",
+    "durationSec": 0.3,
+    "delaySec": 0,
+    "easing": "power2.out",
+    "movement": {
+     "type": "lift",
+     "translateM": [
+      0,
+      0.12,
+      0.08
+     ],
+     "emissive": [
+      1.0,
+      1.6
+     ]
+    },
+    "loop": {
+     "enabled": false,
+     "mode": "once",
+     "seamless": false
+    },
+    "interactionResponse": "reverses on pointer leave"
+   }
+  ]
+ },
+ "cameraSystem": {
+  "type": "PerspectiveCamera",
+  "rail": "scroll-driven, centripetal Catmull-Rom",
+  "shots": [
+   {
+    "id": "shot.hero",
+    "sceneId": "scene.hero",
+    "scroll": [
+     0.0,
+     0.12
+    ],
+    "positionStart": [
+     0,
+     3.05,
+     12.8
+    ],
+    "positionEnd": [
+     0,
+     3.05,
+     12.2
+    ],
+    "lookAtStart": [
+     0,
+     4.7,
+     -7
+    ],
+    "lookAtEnd": [
+     0,
+     4.7,
+     -7
+    ],
+    "fovDeg": 58,
+    "easing": "sine.inOut"
+   },
+   {
+    "id": "shot.about",
+    "sceneId": "scene.about",
+    "scroll": [
+     0.18,
+     0.3
+    ],
+    "positionStart": [
+     0,
+     -8.55,
+     -117
+    ],
+    "positionEnd": [
+     0,
+     -8.55,
+     -117.6
+    ],
+    "lookAtStart": [
+     0,
+     -7.7,
+     -136
+    ],
+    "lookAtEnd": [
+     0,
+     -7.7,
+     -136
+    ],
+    "fovDeg": 54,
+    "easing": "sine.inOut"
+   },
+   {
+    "id": "shot.what",
+    "sceneId": "scene.what",
+    "scroll": [
+     0.36,
+     0.48
+    ],
+    "positionStart": [
+     0,
+     -21.55,
+     -246.7
+    ],
+    "positionEnd": [
+     0,
+     -21.55,
+     -247.3
+    ],
+    "lookAtStart": [
+     0,
+     -20.7,
+     -266
+    ],
+    "lookAtEnd": [
+     0,
+     -20.7,
+     -266
+    ],
+    "fovDeg": 62,
+    "easing": "sine.inOut"
+   },
+   {
+    "id": "shot.projects",
+    "sceneId": "scene.projects",
+    "scroll": [
+     0.54,
+     0.72
+    ],
+    "positionStart": [
+     0,
+     -31.55,
+     -376.6
+    ],
+    "positionEnd": [
+     0,
+     -31.55,
+     -377.2
+    ],
+    "lookAtStart": [
+     0,
+     -32.55,
+     -394
+    ],
+    "lookAtEnd": [
+     0,
+     -32.55,
+     -394
+    ],
+    "fovDeg": 62,
+    "easing": "sine.inOut"
+   },
+   {
+    "id": "shot.tech",
+    "sceneId": "scene.tech",
+    "scroll": [
+     0.78,
+     0.89
+    ],
+    "positionStart": [
+     0,
+     -45.15,
+     -506.5
+    ],
+    "positionEnd": [
+     0,
+     -45.15,
+     -507.1
+    ],
+    "lookAtStart": [
+     0,
+     -44.15,
+     -526
+    ],
+    "lookAtEnd": [
+     0,
+     -44.15,
+     -526
+    ],
+    "fovDeg": 68,
+    "easing": "sine.inOut"
+   },
+   {
+    "id": "shot.contact",
+    "sceneId": "scene.contact",
+    "scroll": [
+     0.95,
+     1.0
+    ],
+    "positionStart": [
+     0,
+     -56.2,
+     -637
+    ],
+    "positionEnd": [
+     0,
+     -56.2,
+     -637.6
+    ],
+    "lookAtStart": [
+     0,
+     -54.8,
+     -658
+    ],
+    "lookAtEnd": [
+     0,
+     -54.8,
+     -658
+    ],
+    "fovDeg": 54,
+    "easing": "sine.inOut"
+   }
+  ],
+  "damping": {
+   "positionLambda": 8,
+   "lookLambda": 8
+  },
+  "pointerParallax": {
+   "maxOffsetM": [
+    0.35,
+    0.2,
+    0
+   ],
+   "lambda": 3
+  },
+  "idleBreathing": {
+   "amplitudeM": 0.05,
+   "periodSec": 9
+  },
+  "focusShot": {
+   "trigger": "exhibit select",
+   "distanceM": 5.5,
+   "durationSec": 1.2,
+   "easing": "power3.inOut",
+   "returnSec": 0.9
+  },
+  "mobileFovAddDeg": 12,
+  "maxRollDeg": 0
+ },
+ "scrollSystem": {
+  "driver": "GSAP ScrollTrigger",
+  "virtualHeightVh": 1800,
+  "scrubSmoothingSec": 0.8,
+  "segments": [
+   {
+    "id": "scene.hero",
+    "range": [
+     0.0,
+     0.12
+    ],
+    "kind": "room"
+   },
+   {
+    "id": "transition.hero_about",
+    "range": [
+     0.12,
+     0.18
+    ],
+    "kind": "tunnel"
+   },
+   {
+    "id": "scene.about",
+    "range": [
+     0.18,
+     0.3
+    ],
+    "kind": "room"
+   },
+   {
+    "id": "transition.about_what",
+    "range": [
+     0.3,
+     0.36
+    ],
+    "kind": "tunnel"
+   },
+   {
+    "id": "scene.what",
+    "range": [
+     0.36,
+     0.48
+    ],
+    "kind": "room"
+   },
+   {
+    "id": "transition.what_projects",
+    "range": [
+     0.48,
+     0.54
+    ],
+    "kind": "tunnel"
+   },
+   {
+    "id": "scene.projects",
+    "range": [
+     0.54,
+     0.72
+    ],
+    "kind": "room"
+   },
+   {
+    "id": "transition.projects_tech",
+    "range": [
+     0.72,
+     0.78
+    ],
+    "kind": "tunnel"
+   },
+   {
+    "id": "scene.tech",
+    "range": [
+     0.78,
+     0.89
+    ],
+    "kind": "room"
+   },
+   {
+    "id": "transition.tech_contact",
+    "range": [
+     0.89,
+     0.95
+    ],
+    "kind": "tunnel"
+   },
+   {
+    "id": "scene.contact",
+    "range": [
+     0.95,
+     1.0
+    ],
+    "kind": "room"
+   }
+  ],
+  "snap": "none; navigation jumps to the middle of a room range",
+  "reversible": true,
+  "storeKey": "scrollProgress (ref, not React state, per frame)"
+ },
+ "marineLifeSystem": {
+  "species": [
+   {
+    "speciesId": "species.humpback",
+    "modelAssetRef": "asset.model.humpback",
+    "instanceCount": 1,
+    "scaleRange": [
+     1.0,
+     1.0
+    ],
+    "sceneIds": [
+     "scene.hero",
+     "scene.contact"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -82,
+      6,
+      -74
+     ],
+     "max": [
+      -70,
+      10,
+      -66
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    "swimSpeedMps": [
+     1.2,
+     2.6
+    ],
+    "accelerationMps2": 0.12,
+    "decelerationMps2": 0.1,
+    "turnSpeedDegPerSec": 6,
+    "bodyAnimationId": "anim.whale.body",
+    "tailAnimationId": "anim.whale.fluke",
+    "finAnimationId": "anim.whale.pectoral",
+    "idleAnimationId": "anim.whale.head",
+    "behaviourStates": [
+     "distantCruise",
+     "approach",
+     "closePass",
+     "depart"
+    ],
+    "transitionRules": [
+     {
+      "from": "distantCruise",
+      "to": "approach",
+      "when": "path progress >= 0.12",
+      "blendSec": 6
+     },
+     {
+      "from": "approach",
+      "to": "closePass",
+      "when": "path progress >= 0.30 and close-pass roll succeeds (p=0.4 per cycle)",
+      "blendSec": 5
+     },
+     {
+      "from": "closePass",
+      "to": "depart",
+      "when": "path progress >= 0.55",
+      "blendSec": 6
+     },
+     {
+      "from": "depart",
+      "to": "distantCruise",
+      "when": "distance from camera > 75m",
+      "blendSec": 4
+     }
+    ],
+    "swimmingPath": {
+     "pathId": "path.whale.grand",
+     "speedNoise": 0.12,
+     "lateralNoiseM": 1.5
+    },
+    "collisionRadiusM": 4.0,
+    "interactionResponse": "no direct response",
+    "lightingResponse": "receives blue fog tint and top caustics; rim light #5DC9EA",
+    "shadowBehaviour": "casts event.whaleShadow onto window and floor during closePass",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "rim light #7FE6FF, barnacle glints",
+     "mode.abyss": "silhouette only, speed x0.6",
+     "mode.calm": "close pass disabled, speed x0.7"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 45000,
+     "maxBones": 48,
+     "textureSizePx": 2048
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.shark",
+    "modelAssetRef": "asset.model.shark",
+    "instanceCount": 3,
+    "scaleRange": [
+     0.85,
+     1.1
+    ],
+    "sceneIds": [
+     "scene.projects",
+     "scene.contact"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -30,
+      3,
+      -55
+     ],
+     "max": [
+      30,
+      7,
+      -30
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    "swimSpeedMps": [
+     0.6,
+     1.8
+    ],
+    "accelerationMps2": 0.5,
+    "decelerationMps2": 0.35,
+    "turnSpeedDegPerSec": 35,
+    "bodyAnimationId": "anim.shark.tail",
+    "tailAnimationId": "anim.shark.tail",
+    "finAnimationId": "anim.shark.fins",
+    "idleAnimationId": "anim.shark.tail",
+    "behaviourStates": [
+     "idleCruise",
+     "turning",
+     "approaching",
+     "retreating"
+    ],
+    "transitionRules": [
+     {
+      "from": "idleCruise",
+      "to": "turning",
+      "when": "path curvature > 0.08",
+      "blendSec": 0.8
+     },
+     {
+      "from": "turning",
+      "to": "idleCruise",
+      "when": "path curvature < 0.04",
+      "blendSec": 0.8
+     },
+     {
+      "from": "idleCruise",
+      "to": "approaching",
+      "when": "random every 20-45s",
+      "blendSec": 2
+     },
+     {
+      "from": "approaching",
+      "to": "retreating",
+      "when": "within 1.0m of glass",
+      "blendSec": 2
+     },
+     {
+      "from": "retreating",
+      "to": "idleCruise",
+      "when": "back on patrol spline",
+      "blendSec": 2
+     }
+    ],
+    "swimmingPath": {
+     "pathId": "path.shark.deep",
+     "exhibitTankPathId": "path.shark.patrol"
+    },
+    "collisionRadiusM": 1.2,
+    "interactionResponse": "never follows visitor; fraud exhibit triggers anim.fraud.sharkPass",
+    "lightingResponse": "red rim during anim.fraud.pulse",
+    "shadowBehaviour": "soft blob shadow on tank bed",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "eye glint only",
+     "mode.abyss": "distant silhouettes, speed x0.6, fog density x1.5",
+     "mode.calm": "approaching state disabled"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 18000,
+     "maxBones": 24,
+     "textureSizePx": 2048
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.tropical",
+    "modelAssetRef": "asset.model.tropicalFish",
+    "instanceCount": 220,
+    "scaleRange": [
+     0.6,
+     1.3
+    ],
+    "sceneIds": [
+     "scene.hero",
+     "scene.about",
+     "scene.projects"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -25,
+      0,
+      -30
+     ],
+     "max": [
+      25,
+      8,
+      -14
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -40,
+      -2,
+      -45
+     ],
+     "max": [
+      40,
+      16,
+      -11.5
+     ]
+    },
+    "swimSpeedMps": [
+     0.5,
+     2.2
+    ],
+    "accelerationMps2": 1.8,
+    "decelerationMps2": 1.2,
+    "turnSpeedDegPerSec": 180,
+    "bodyAnimationId": "anim.fish.tail",
+    "tailAnimationId": "anim.fish.tail",
+    "finAnimationId": "anim.fish.fins",
+    "idleAnimationId": "anim.fish.fins",
+    "behaviourStates": [
+     "schooling",
+     "formation",
+     "fleeing",
+     "regrouping",
+     "resting"
+    ],
+    "transitionRules": [
+     {
+      "from": "schooling",
+      "to": "formation",
+      "when": "anim.fish.formation fires",
+      "blendSec": 2.5
+     },
+     {
+      "from": "formation",
+      "to": "schooling",
+      "when": "formation timer ends",
+      "blendSec": 2.5
+     },
+     {
+      "from": "schooling",
+      "to": "fleeing",
+      "when": "predator or whale within 8m, or pointer ray within 2.5m",
+      "blendSec": 0.2
+     },
+     {
+      "from": "fleeing",
+      "to": "regrouping",
+      "when": "threat absent for 1.5s",
+      "blendSec": 0.6
+     },
+     {
+      "from": "regrouping",
+      "to": "schooling",
+      "when": "school radius < 5m",
+      "blendSec": 1.5
+     },
+     {
+      "from": "schooling",
+      "to": "resting",
+      "when": "random p=0.02 per 10s near coral",
+      "blendSec": 2
+     },
+     {
+      "from": "resting",
+      "to": "schooling",
+      "when": "after 3-8s",
+      "blendSec": 1
+     }
+    ],
+    "swimmingPath": {
+     "type": "boids",
+     "schoolCount": 5,
+     "fishPerSchool": 44,
+     "waypointVolume": "allowedMovementVolume"
+    },
+    "collisionRadiusM": 0.12,
+    "interactionResponse": "gentle avoidance of pointer ray, impulse 0.8 m/s",
+    "lightingResponse": "iridescent response to god rays",
+    "shadowBehaviour": "no shadows",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "stripes emit #5DC9EA at 0.6",
+     "mode.abyss": "count x0.3, desaturated",
+     "mode.calm": "speed x0.6, no formations"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 600,
+     "maxBones": 0,
+     "textureSizePx": 1024
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.clownfish",
+    "modelAssetRef": "asset.model.clownfish",
+    "instanceCount": 6,
+    "scaleRange": [
+     0.9,
+     1.1
+    ],
+    "sceneIds": [
+     "scene.about"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -22,
+      0,
+      -16
+     ],
+     "max": [
+      -16,
+      3,
+      -12
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -24,
+      -1,
+      -18
+     ],
+     "max": [
+      -14,
+      4,
+      -11.5
+     ]
+    },
+    "swimSpeedMps": [
+     0.15,
+     0.7
+    ],
+    "accelerationMps2": 1.0,
+    "decelerationMps2": 0.9,
+    "turnSpeedDegPerSec": 220,
+    "bodyAnimationId": "anim.fish.tail",
+    "tailAnimationId": "anim.fish.tail",
+    "finAnimationId": "anim.fish.fins",
+    "idleAnimationId": "anim.clown.hover",
+    "behaviourStates": [
+     "hovering",
+     "exploring",
+     "hiding"
+    ],
+    "transitionRules": [
+     {
+      "from": "hovering",
+      "to": "exploring",
+      "when": "after 4-9s",
+      "blendSec": 0.5
+     },
+     {
+      "from": "exploring",
+      "to": "hovering",
+      "when": "within 0.4m of home coral",
+      "blendSec": 0.5
+     },
+     {
+      "from": "hovering",
+      "to": "hiding",
+      "when": "pointer within 1.5m",
+      "blendSec": 0.15
+     },
+     {
+      "from": "hiding",
+      "to": "hovering",
+      "when": "pointer gone 2s",
+      "blendSec": 0.8
+     }
+    ],
+    "swimmingPath": {
+     "type": "wanderAroundAnchor",
+     "anchor": [
+      -19,
+      1.2,
+      -14
+     ],
+     "radiusM": 2.0
+    },
+    "collisionRadiusM": 0.1,
+    "interactionResponse": "hides in coral",
+    "lightingResponse": "warm fill from coral light",
+    "shadowBehaviour": "no shadows",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "white bands glow faintly",
+     "mode.abyss": "hidden",
+     "mode.calm": "exploring disabled"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 900,
+     "maxBones": 6,
+     "textureSizePx": 1024
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.jellyfish",
+    "modelAssetRef": "asset.model.jellyfish",
+    "instanceCount": 36,
+    "scaleRange": [
+     0.3,
+     1.6
+    ],
+    "sceneIds": [
+     "scene.what",
+     "scene.tech",
+     "scene.contact"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -24,
+      1,
+      -30
+     ],
+     "max": [
+      24,
+      12,
+      -13
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -30,
+      -1,
+      -36
+     ],
+     "max": [
+      30,
+      16,
+      -11.5
+     ]
+    },
+    "swimSpeedMps": [
+     0.03,
+     0.18
+    ],
+    "accelerationMps2": 0.06,
+    "decelerationMps2": 0.04,
+    "turnSpeedDegPerSec": 15,
+    "bodyAnimationId": "anim.jelly.pulse",
+    "tailAnimationId": "anim.jelly.tentacle",
+    "finAnimationId": "anim.jelly.glow",
+    "idleAnimationId": "anim.jelly.drift",
+    "behaviourStates": [
+     "drifting",
+     "selected",
+     "makingRoom",
+     "returning"
+    ],
+    "transitionRules": [
+     {
+      "from": "drifting",
+      "to": "selected",
+      "when": "onTechSelect for this tank",
+      "blendSec": 1.6
+     },
+     {
+      "from": "drifting",
+      "to": "makingRoom",
+      "when": "selected neighbour within 2.5m",
+      "blendSec": 1.2
+     },
+     {
+      "from": "selected",
+      "to": "returning",
+      "when": "dismiss",
+      "blendSec": 2
+     },
+     {
+      "from": "makingRoom",
+      "to": "returning",
+      "when": "selection cleared",
+      "blendSec": 2
+     },
+     {
+      "from": "returning",
+      "to": "drifting",
+      "when": "within 0.2m of home",
+      "blendSec": 1
+     }
+    ],
+    "swimmingPath": {
+     "type": "noiseDrift",
+     "noise": "curl",
+     "homeReturnStrength": 0.2,
+     "tankOverride": "in cylinder tanks, clamp to tank interior minus collision radius"
+    },
+    "collisionRadiusM": 0.5,
+    "interactionResponse": "see anim.jelly.select",
+    "lightingResponse": "self emissive with bloom; lights nearby glass in own colour",
+    "shadowBehaviour": "no shadows; additive light spill",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "emissive x1.6",
+     "mode.abyss": "only 8 instances, pale #9FD8E8",
+     "mode.calm": "pulse frequency x0.7"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 2500,
+     "maxBones": 0,
+     "textureSizePx": 1024
+    },
+    "volumeSpaceNote": "room-local",
+    "tankAllocation": {
+     "countsTowardInstanceCount": true,
+     "perTank": {
+      "tank.w1": {
+       "hero": 1,
+       "small": 4
+      },
+      "tank.t1": {
+       "hero": 1,
+       "small": 3
+      },
+      "tank.t2": {
+       "hero": 1,
+       "small": 3
+      },
+      "tank.t3": {
+       "hero": 1,
+       "small": 3
+      },
+      "tank.t4": {
+       "hero": 1,
+       "small": 3
+      },
+      "tank.t5": {
+       "hero": 1,
+       "small": 3
+      },
+      "tank.t6": {
+       "hero": 1,
+       "small": 3
+      }
+     },
+     "heroScale": 1.4,
+     "smallScale": [
+      0.3,
+      0.5
+     ],
+     "remaining": "open ocean in scene.what, scene.tech and scene.contact",
+     "selectable": "hero only"
+    }
+   },
+   {
+    "speciesId": "species.manta",
+    "modelAssetRef": "asset.model.manta",
+    "instanceCount": 2,
+    "scaleRange": [
+     0.9,
+     1.15
+    ],
+    "sceneIds": [
+     "scene.hero",
+     "scene.about",
+     "scene.what"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -18,
+      13,
+      4
+     ],
+     "max": [
+      -8,
+      16,
+      10
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    },
+    "swimSpeedMps": [
+     0.7,
+     1.6
+    ],
+    "accelerationMps2": 0.25,
+    "decelerationMps2": 0.2,
+    "turnSpeedDegPerSec": 20,
+    "bodyAnimationId": "anim.manta.flap",
+    "tailAnimationId": "anim.manta.bank",
+    "finAnimationId": "anim.manta.flap",
+    "idleAnimationId": "anim.manta.flap",
+    "behaviourStates": [
+     "gliding",
+     "banking",
+     "overheadPass"
+    ],
+    "transitionRules": [
+     {
+      "from": "gliding",
+      "to": "banking",
+      "when": "path curvature > 0.03",
+      "blendSec": 1.5
+     },
+     {
+      "from": "banking",
+      "to": "gliding",
+      "when": "path curvature < 0.015",
+      "blendSec": 1.5
+     },
+     {
+      "from": "gliding",
+      "to": "overheadPass",
+      "when": "projected position crosses dome centre",
+      "blendSec": 2
+     },
+     {
+      "from": "overheadPass",
+      "to": "gliding",
+      "when": "leaves dome centre",
+      "blendSec": 2
+     }
+    ],
+    "swimmingPath": {
+     "pathId": "path.manta.overhead",
+     "instancePhaseOffset": 0.5
+    },
+    "collisionRadiusM": 2.2,
+    "interactionResponse": "no direct response",
+    "lightingResponse": "backlit by surface; underside receives caustics",
+    "shadowBehaviour": "casts moving shadow on floor during overheadPass",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "spot pattern emits faintly",
+     "mode.abyss": "single distant silhouette",
+     "mode.calm": "speed x0.6"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 9000,
+     "maxBones": 20,
+     "textureSizePx": 1024
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.turtle",
+    "modelAssetRef": "asset.model.turtle",
+    "instanceCount": 2,
+    "scaleRange": [
+     0.8,
+     1.1
+    ],
+    "sceneIds": [
+     "scene.about",
+     "scene.contact"
+    ],
+    "spawnVolume": {
+     "space": "roomLocal",
+     "min": [
+      -26,
+      5,
+      -24
+     ],
+     "max": [
+      -18,
+      9,
+      -18
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "roomLocal",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    "swimSpeedMps": [
+     0.3,
+     0.9
+    ],
+    "accelerationMps2": 0.2,
+    "decelerationMps2": 0.15,
+    "turnSpeedDegPerSec": 25,
+    "bodyAnimationId": "anim.turtle.flipper",
+    "tailAnimationId": "anim.turtle.flipper",
+    "finAnimationId": "anim.turtle.flipper",
+    "idleAnimationId": "anim.turtle.flipper",
+    "behaviourStates": [
+     "paddling",
+     "gliding",
+     "resting"
+    ],
+    "transitionRules": [
+     {
+      "from": "paddling",
+      "to": "gliding",
+      "when": "after 2-4 strokes",
+      "blendSec": 0.8
+     },
+     {
+      "from": "gliding",
+      "to": "paddling",
+      "when": "speed < 0.4",
+      "blendSec": 0.8
+     },
+     {
+      "from": "gliding",
+      "to": "resting",
+      "when": "random p=0.05 per minute",
+      "blendSec": 3
+     },
+     {
+      "from": "resting",
+      "to": "paddling",
+      "when": "after 5-10s",
+      "blendSec": 2
+     }
+    ],
+    "swimmingPath": {
+     "pathId": "path.turtle.arc",
+     "instancePhaseOffset": 0.45
+    },
+    "collisionRadiusM": 0.9,
+    "interactionResponse": "turns head toward pointer within 4m",
+    "lightingResponse": "shell receives caustics",
+    "shadowBehaviour": "soft shadow",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "subtle rim",
+     "mode.abyss": "hidden",
+     "mode.calm": "resting more frequent"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 12000,
+     "maxBones": 22,
+     "textureSizePx": 1024
+    },
+    "volumeSpaceNote": "room-local"
+   },
+   {
+    "speciesId": "species.betta",
+    "modelAssetRef": "asset.model.betta",
+    "instanceCount": 1,
+    "scaleRange": [
+     1.0,
+     1.0
+    ],
+    "sceneIds": [
+     "scene.what"
+    ],
+    "spawnVolume": {
+     "space": "tankLocal",
+     "min": [
+      -0.5,
+      1.6,
+      -0.5
+     ],
+     "max": [
+      0.5,
+      2.8,
+      0.5
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "tankLocal",
+     "min": [
+      -0.9,
+      1.0,
+      -0.9
+     ],
+     "max": [
+      0.9,
+      3.6,
+      0.9
+     ]
+    },
+    "swimSpeedMps": [
+     0.05,
+     0.3
+    ],
+    "accelerationMps2": 0.2,
+    "decelerationMps2": 0.2,
+    "turnSpeedDegPerSec": 60,
+    "bodyAnimationId": "anim.betta.body",
+    "tailAnimationId": "anim.betta.finflow",
+    "finAnimationId": "anim.betta.finflow",
+    "idleAnimationId": "anim.betta.finflow",
+    "behaviourStates": [
+     "hovering",
+     "displaying",
+     "turning"
+    ],
+    "transitionRules": [
+     {
+      "from": "hovering",
+      "to": "turning",
+      "when": "within 0.2m of tank wall",
+      "blendSec": 0.8
+     },
+     {
+      "from": "turning",
+      "to": "hovering",
+      "when": "heading clear",
+      "blendSec": 0.8
+     },
+     {
+      "from": "hovering",
+      "to": "displaying",
+      "when": "exhibit selected",
+      "blendSec": 0.6
+     },
+     {
+      "from": "displaying",
+      "to": "hovering",
+      "when": "dismissed",
+      "blendSec": 1.2
+     }
+    ],
+    "swimmingPath": {
+     "type": "wanderInTank",
+     "tankId": "tank.w3"
+    },
+    "collisionRadiusM": 0.45,
+    "interactionResponse": "faces pointer",
+    "lightingResponse": "pink-violet translucency through fins",
+    "shadowBehaviour": "no shadows",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "fin edges glow #EF74BF",
+     "mode.abyss": "hidden",
+     "mode.calm": "slower turns"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 16000,
+     "maxBones": 30,
+     "textureSizePx": 2048
+    },
+    "volumeSpaceNote": "tank-local (origin at tank base centre)"
+   },
+   {
+    "speciesId": "species.octopus",
+    "modelAssetRef": "asset.model.octopus",
+    "instanceCount": 1,
+    "scaleRange": [
+     1.0,
+     1.0
+    ],
+    "sceneIds": [
+     "scene.what"
+    ],
+    "spawnVolume": {
+     "space": "tankLocal",
+     "min": [
+      -0.3,
+      1.6,
+      -0.3
+     ],
+     "max": [
+      0.3,
+      2.4,
+      0.3
+     ]
+    },
+    "allowedMovementVolume": {
+     "space": "tankLocal",
+     "min": [
+      -0.8,
+      0.9,
+      -0.8
+     ],
+     "max": [
+      0.8,
+      3.4,
+      0.8
+     ]
+    },
+    "swimSpeedMps": [
+     0.0,
+     0.2
+    ],
+    "accelerationMps2": 0.15,
+    "decelerationMps2": 0.15,
+    "turnSpeedDegPerSec": 30,
+    "bodyAnimationId": "anim.octopus.breathe",
+    "tailAnimationId": "anim.octopus.arms",
+    "finAnimationId": "anim.octopus.arms",
+    "idleAnimationId": "anim.octopus.arms",
+    "behaviourStates": [
+     "perched",
+     "exploring",
+     "solving"
+    ],
+    "transitionRules": [
+     {
+      "from": "perched",
+      "to": "exploring",
+      "when": "after 8-15s",
+      "blendSec": 1.5
+     },
+     {
+      "from": "exploring",
+      "to": "perched",
+      "when": "after 4-7s",
+      "blendSec": 1.5
+     },
+     {
+      "from": "perched",
+      "to": "solving",
+      "when": "exhibit selected",
+      "blendSec": 1
+     },
+     {
+      "from": "solving",
+      "to": "perched",
+      "when": "dismissed",
+      "blendSec": 1
+     }
+    ],
+    "swimmingPath": {
+     "type": "anchoredCrawl",
+     "tankId": "tank.w4",
+     "anchor": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    "collisionRadiusM": 0.6,
+    "interactionResponse": "watches pointer with eyes and mantle",
+    "lightingResponse": "warm gold bounce from cube",
+    "shadowBehaviour": "contact shadow on rocks",
+    "modeVariations": {
+     "mode.day": "base values",
+     "mode.midnight": "suckers emit violet",
+     "mode.abyss": "eyes only visible",
+     "mode.calm": "exploring disabled"
+    },
+    "animationPhaseOffset": "uniform random 0..1 per instance",
+    "lod": [
+     {
+      "level": 0,
+      "maxDistanceM": 25,
+      "triangleFraction": 1.0
+     },
+     {
+      "level": 1,
+      "maxDistanceM": 55,
+      "triangleFraction": 0.45
+     },
+     {
+      "level": 2,
+      "maxDistanceM": 140,
+      "triangleFraction": 0.15
+     }
+    ],
+    "performanceBudget": {
+     "maxTrianglesPerInstance": 22000,
+     "maxBones": 120,
+     "textureSizePx": 2048
+    },
+    "volumeSpaceNote": "tank-local (origin at tank base centre)"
+   }
+  ],
+  "paths": [
+   {
+    "id": "path.whale.grand",
+    "space": "roomLocal",
+    "type": "centripetalCatmullRom",
+    "closed": true,
+    "cycleSec": 140,
+    "points": [
+     [
+      -80,
+      8,
+      -70
+     ],
+     [
+      -45,
+      11,
+      -45
+     ],
+     [
+      -18,
+      14,
+      -24
+     ],
+     [
+      4,
+      15,
+      -19
+     ],
+     [
+      30,
+      13,
+      -26
+     ],
+     [
+      70,
+      9,
+      -60
+     ],
+     [
+      40,
+      4,
+      -76
+     ],
+     [
+      -40,
+      3,
+      -77
+     ]
+    ],
+    "hiddenSegments": "points 5-0 sit beyond fog distance, so the loop is never seen resetting"
+   },
+   {
+    "id": "path.shark.patrol",
+    "space": "tankLocal:tank.p02",
+    "type": "centripetalCatmullRom",
+    "closed": true,
+    "cycleSec": 26,
+    "points": [
+     [
+      -0.8,
+      2.4,
+      0
+     ],
+     [
+      0,
+      2.7,
+      -0.8
+     ],
+     [
+      0.8,
+      2.3,
+      0
+     ],
+     [
+      0,
+      2.0,
+      0.8
+     ]
+    ]
+   },
+   {
+    "id": "path.shark.fraudPass",
+    "space": "tankLocal:tank.p02",
+    "type": "centripetalCatmullRom",
+    "closed": false,
+    "cycleSec": 6,
+    "points": [
+     [
+      -0.9,
+      2.3,
+      -0.3
+     ],
+     [
+      -0.3,
+      2.4,
+      -0.7
+     ],
+     [
+      0.4,
+      2.3,
+      -0.7
+     ],
+     [
+      0.9,
+      2.2,
+      -0.2
+     ]
+    ]
+   },
+   {
+    "id": "path.shark.deep",
+    "space": "roomLocal",
+    "type": "centripetalCatmullRom",
+    "closed": true,
+    "cycleSec": 70,
+    "points": [
+     [
+      -30,
+      4,
+      -40
+     ],
+     [
+      0,
+      6,
+      -30
+     ],
+     [
+      30,
+      3,
+      -42
+     ],
+     [
+      0,
+      2,
+      -60
+     ]
+    ]
+   },
+   {
+    "id": "path.manta.overhead",
+    "space": "roomLocal",
+    "type": "centripetalCatmullRom",
+    "closed": true,
+    "cycleSec": 55,
+    "points": [
+     [
+      -18,
+      13,
+      10
+     ],
+     [
+      -6,
+      15,
+      -4
+     ],
+     [
+      10,
+      14,
+      -7
+     ],
+     [
+      18,
+      16,
+      6
+     ],
+     [
+      4,
+      18,
+      12
+     ]
+    ]
+   },
+   {
+    "id": "path.turtle.arc",
+    "space": "roomLocal",
+    "type": "centripetalCatmullRom",
+    "closed": true,
+    "cycleSec": 90,
+    "points": [
+     [
+      -26,
+      5,
+      -20
+     ],
+     [
+      -6,
+      8,
+      -15
+     ],
+     [
+      18,
+      6,
+      -18
+     ],
+     [
+      26,
+      9,
+      -34
+     ],
+     [
+      -10,
+      10,
+      -40
+     ]
+    ]
+   }
+  ],
+  "boids": {
+   "separation": {
+    "radiusM": 0.45,
+    "weight": 1.6
+   },
+   "alignment": {
+    "radiusM": 1.6,
+    "weight": 1.0
+   },
+   "cohesion": {
+    "radiusM": 2.6,
+    "weight": 0.8
+   },
+   "obstacleAvoidance": {
+    "lookAheadM": 2.0,
+    "weight": 2.5
+   },
+   "boundaryAvoidance": {
+    "marginM": 1.5,
+    "weight": 2.0
+   },
+   "predatorAvoidance": {
+    "radiusM": 8,
+    "weight": 3.0,
+    "predators": [
+     "species.shark",
+     "species.humpback"
+    ]
+   },
+   "speedMatching": {
+    "weight": 0.6
+   },
+   "neighbourLimit": 7,
+   "spatialHashCellM": 3,
+   "updateHz": 30
+  },
+  "events": [
+   {
+    "id": "event.whaleClosePass",
+    "sceneIds": [
+     "scene.hero",
+     "scene.contact"
+    ],
+    "description": "whale crosses behind and above the title",
+    "trigger": "whale state closePass",
+    "intervalRuleSec": "at most once per 140 s cycle, probability 0.4; first hero visit forced at 20 s",
+    "durationSec": 18
+   },
+   {
+    "id": "event.whaleShadow",
+    "sceneIds": [
+     "scene.hero",
+     "scene.contact"
+    ],
+    "description": "key light x0.55, god rays 0.25, soft shadow decal tracks whale, nearby fish flee",
+    "trigger": "event.whaleClosePass",
+    "fadeSec": 3,
+    "easing": "sine.inOut"
+   }
+  ],
+  "containment": "after steering, clamp to allowed volume shrunk by collision radius; spline creatures are validated at build time"
+ },
+ "underwaterPhysics": {
+  "method": "kinematic approximation, no rigid-body engine",
+  "current": {
+   "direction": [
+    1,
+    0,
+    0.2
+   ],
+   "speedMps": 0.08,
+   "noise": "curl noise, 0.1 Hz, amplitude 0.05 m/s"
+  },
+  "buoyancy": {
+   "jellyfishRiseBiasMps": 0.02,
+   "sinkBetweenPulsesMps": 0.015
+  },
+  "dragCoefficient": 0.9,
+  "bubbleRiseMps": 0.6,
+  "avoidance": {
+   "creatures": "sphere radii",
+   "architecture": "signed distance to boxes and cylinders",
+   "priority": [
+    "architecture",
+    "predator",
+    "neighbours",
+    "path"
+   ]
+  },
+  "maxDeltaSec": 0.05
+ },
+ "shaderSystem": {
+  "shaders": [
+   {
+    "id": "shader.caustics",
+    "purpose": "animated light net on floors and creature backs",
+    "stage": "fragment",
+    "uniforms": {
+     "uTime": "float",
+     "uColor": "#7FE6FF",
+     "uScale": 0.35,
+     "uStrength": 0.6
+    },
+    "glsl": "uniform float uTime; uniform vec3 uColor; uniform float uScale; uniform float uStrength; varying vec3 vWorld;\nfloat net(vec2 p){ for(int i=0;i<3;i++){ p+=vec2(sin(p.y*1.7+uTime*0.6),cos(p.x*1.5-uTime*0.5))*0.6; } return pow(1.0-abs(sin(p.x)*sin(p.y)),6.0); }\nvoid main(){ float c=net(vWorld.xz*uScale*6.2831); gl_FragColor=vec4(uColor*c*uStrength,c*uStrength); }"
+   },
+   {
+    "id": "shader.fishSwim",
+    "purpose": "instanced body and tail deformation",
+    "stage": "vertex",
+    "uniforms": {
+     "uTime": "float",
+     "uAmplitude": 0.08,
+     "uFrequencyHz": 2.2
+    },
+    "glsl": "uniform float uTime; uniform float uAmplitude; uniform float uFrequencyHz; attribute float aPhase; attribute float aSpeed;\nvoid main(){ vec3 p=position; float tail=smoothstep(-0.5,0.5,p.z); p.x+=sin(uTime*6.2831*uFrequencyHz*aSpeed+aPhase*6.2831-p.z*5.0)*uAmplitude*tail; gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(p,1.0); }"
+   },
+   {
+    "id": "shader.jellyfish",
+    "purpose": "bell contraction",
+    "stage": "vertex",
+    "uniforms": {
+     "uTime": "float",
+     "uPeriod": 3.2,
+     "uContract": 0.22
+    },
+    "glsl": "uniform float uTime; uniform float uPeriod; uniform float uContract; attribute float aPhase; varying vec3 vNormalV; varying vec3 vViewDir;\nvoid main(){ float t=fract(uTime/uPeriod+aPhase); float c=t<0.35?smoothstep(0.0,0.35,t):1.0-smoothstep(0.35,1.0,t); vec3 p=position; float rim=1.0-clamp(p.y,0.0,1.0); p.xz*=1.0-uContract*c*rim; p.y*=1.0+0.18*c; vec4 mv=modelViewMatrix*instanceMatrix*vec4(p,1.0); vNormalV=normalize(normalMatrix*mat3(instanceMatrix)*normal); vViewDir=-mv.xyz; gl_Position=projectionMatrix*mv; }"
+   },
+   {
+    "id": "shader.jellyGlow",
+    "purpose": "translucent fresnel bioluminescence",
+    "stage": "fragment",
+    "uniforms": {
+     "uColor": "#5DC9EA",
+     "uIntensity": 1.0
+    },
+    "glsl": "uniform vec3 uColor; uniform float uIntensity; varying vec3 vNormalV; varying vec3 vViewDir;\nvoid main(){ float f=pow(1.0-abs(dot(normalize(vNormalV),normalize(vViewDir))),2.0); gl_FragColor=vec4(uColor*(0.25+f*1.4)*uIntensity,0.18+f*0.7); }"
+   },
+   {
+    "id": "shader.waterSurface",
+    "purpose": "surface waves seen from below",
+    "stage": "vertex+fragment",
+    "uniforms": {
+     "uTime": "float",
+     "uDeep": "#09557C",
+     "uBright": "#7FE6FF"
+    },
+    "glsl": "// vertex\nuniform float uTime; varying float vH;\nvoid main(){ vec3 p=position; float h=sin(p.x*1.25+uTime*1.1)*0.09+sin(p.y*0.9-uTime*0.8)*0.06+sin((p.x+p.y)*2.1+uTime*1.7)*0.03; p.z+=h; vH=h; gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0); }\n// fragment\nuniform vec3 uDeep; uniform vec3 uBright; varying float vH;\nvoid main(){ gl_FragColor=vec4(mix(uDeep,uBright,smoothstep(-0.05,0.18,vH)),0.9); }"
+   },
+   {
+    "id": "shader.godRays",
+    "purpose": "cheap volumetric shafts on additive billboards",
+    "stage": "fragment",
+    "uniforms": {
+     "uTime": "float",
+     "uColor": "#7FE6FF",
+     "uIntensity": 0.7
+    },
+    "glsl": "uniform float uTime; uniform vec3 uColor; uniform float uIntensity; varying vec2 vUv;\nvoid main(){ float s=0.5+0.5*sin(vUv.x*23.0+uTime*0.35); s*=0.5+0.5*sin(vUv.x*11.0-uTime*0.22); float a=s*smoothstep(0.0,0.9,vUv.y)*smoothstep(0.0,0.2,vUv.x)*smoothstep(1.0,0.8,vUv.x)*uIntensity; gl_FragColor=vec4(uColor,a*0.35); }"
+   }
+  ],
+  "postprocessing": [
+   {
+    "effect": "bloom",
+    "intensity": 0.7,
+    "luminanceThreshold": 0.75
+   },
+   {
+    "effect": "vignette",
+    "darkness": 0.45
+   },
+   {
+    "effect": "depthOfField",
+    "when": "exhibit focused, high tier only",
+    "bokehScale": 2
+   }
+  ],
+  "refraction": "MeshPhysicalMaterial transmission on hero glass only; other panes use fresnel plus environment reflection"
+ },
+ "particleSystem": {
+  "emitters": [
+   {
+    "id": "particle.marineSnow",
+    "sceneIds": [
+     "scene.hero",
+     "scene.about",
+     "scene.what",
+     "scene.projects",
+     "scene.tech",
+     "scene.contact"
+    ],
+    "count": 1500,
+    "sizeM": 0.02,
+    "colour": "#C4DCE8",
+    "velocityMps": [
+     0.03,
+     -0.02,
+     0
+    ],
+    "lifetimeSec": 30,
+    "space": "water volumes only",
+    "blending": "additive",
+    "loop": true
+   },
+   {
+    "id": "particle.bubbles",
+    "sceneIds": [
+     "scene.hero",
+     "scene.about",
+     "scene.what",
+     "scene.projects"
+    ],
+    "count": 250,
+    "sizeM": 0.05,
+    "colour": "#EAF7FF",
+    "velocityMps": [
+     0,
+     0.6,
+     0
+    ],
+    "lifetimeSec": 12,
+    "space": "water volumes only",
+    "blending": "additive",
+    "loop": true
+   },
+   {
+    "id": "particle.jellyTrails",
+    "sceneIds": [
+     "scene.tech",
+     "scene.what"
+    ],
+    "count": 400,
+    "sizeM": 0.015,
+    "colour": "#AE7BF2",
+    "velocityMps": [
+     0,
+     -0.04,
+     0
+    ],
+    "lifetimeSec": 4,
+    "space": "water volumes only",
+    "blending": "additive",
+    "loop": true
+   },
+   {
+    "id": "particle.goldMotes",
+    "sceneIds": [
+     "scene.contact"
+    ],
+    "count": 120,
+    "sizeM": 0.02,
+    "colour": "#E8B978",
+    "velocityMps": [
+     0,
+     0.02,
+     0
+    ],
+    "lifetimeSec": 16,
+    "space": "water volumes only",
+    "blending": "additive",
+    "loop": true
+   }
+  ]
+ },
+ "lightingSystem": {
+  "base": [
+   {
+    "id": "light.ambient",
+    "type": "hemisphere",
+    "sky": "#5DC9EA",
+    "ground": "#031221",
+    "intensity": 0.5
+   },
+   {
+    "id": "light.surfaceKey",
+    "type": "directional",
+    "colour": "#BFE9FF",
+    "offsetM": [
+     4,
+     25,
+     -20
+    ],
+    "intensity": 1.4,
+    "castShadow": true,
+    "shadowMapPx": 1024
+   },
+   {
+    "id": "light.godrays",
+    "type": "shaderBillboards",
+    "shaderId": "shader.godRays",
+    "count": 7,
+    "animationId": "anim.godrays"
+   },
+   {
+    "id": "light.warmPractical",
+    "type": "emissiveStrips",
+    "materialId": "material.ledWarm"
+   },
+   {
+    "id": "light.fraudRed",
+    "type": "point",
+    "colour": "#FE4B54",
+    "intensity": 0,
+    "distanceM": 8,
+    "attachTo": "tank.p02"
+   }
+  ],
+  "accentRule": "one unshadowed point light or emissive rim per tank; max 6 dynamic point lights active"
+ },
+ "audioSystem": {
+  "library": "howler",
+  "defaultState": "muted until the visitor enables sound",
+  "masterVolume": 0.6,
+  "tracks": [
+   {
+    "id": "audio.ambience",
+    "description": "deep water room tone",
+    "availability": "pending",
+    "url": null,
+    "loop": true,
+    "volume": 0.5
+   },
+   {
+    "id": "audio.pad",
+    "description": "slow warm ambient music",
+    "availability": "pending",
+    "url": null,
+    "loop": true,
+    "volume": 0.3
+   },
+   {
+    "id": "audio.bubbles",
+    "description": "sparse bubbles",
+    "availability": "pending",
+    "url": null,
+    "loop": true,
+    "volume": 0.2
+   },
+   {
+    "id": "audio.whale",
+    "description": "distant whale call on close pass",
+    "availability": "pending",
+    "url": null,
+    "loop": false,
+    "volume": 0.45
+   },
+   {
+    "id": "audio.chime",
+    "description": "soft glass chime on select",
+    "availability": "pending",
+    "url": null,
+    "loop": false,
+    "volume": 0.3
+   },
+   {
+    "id": "audio.alert",
+    "description": "low muted pulse for fraud exhibit",
+    "availability": "pending",
+    "url": null,
+    "loop": false,
+    "volume": 0.3
+   }
+  ],
+  "zones": [
+   {
+    "id": "audio.zone.hero",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad",
+     "audio.bubbles"
+    ],
+    "lowpassHz": 9000
+   },
+   {
+    "id": "audio.zone.about",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad",
+     "audio.bubbles"
+    ],
+    "lowpassHz": 8100
+   },
+   {
+    "id": "audio.zone.what",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad"
+    ],
+    "lowpassHz": 7200
+   },
+   {
+    "id": "audio.zone.projects",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad"
+    ],
+    "lowpassHz": 6300
+   },
+   {
+    "id": "audio.zone.tech",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad"
+    ],
+    "lowpassHz": 5400
+   },
+   {
+    "id": "audio.zone.contact",
+    "tracks": [
+     "audio.ambience",
+     "audio.pad"
+    ],
+    "lowpassHz": 4500
+   }
+  ],
+  "crossfadeSec": 2.0,
+  "triggers": {
+   "audio.whale": "event.whaleClosePass",
+   "audio.chime": "int.exhibitSelect",
+   "audio.alert": "anim.fraud.pulse"
+  }
+ },
+ "scenes": [
+  {
+   "id": "scene.hero",
+   "name": "Grand Atrium",
+   "order": 0,
+   "worldOrigin": [
+    0,
+    0,
+    0
+   ],
+   "referenceImage": "reference screenshot 1",
+   "scrollRange": [
+    0.0,
+    0.12
+   ],
+   "contentRef": "portfolioContent.hero",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.hero.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.hero.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#062B42",
+    "density": 0.018
+   },
+   "keyLightColor": "#5DC9EA",
+   "speciesIds": [
+    "species.humpback",
+    "species.tropical",
+    "species.manta"
+   ],
+   "objects": [
+    {
+     "id": "object.hero.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.title",
+     "type": "sdfText3D",
+     "position": [
+      0,
+      5.2,
+      -7
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "troikaText",
+      "fontSizeM": 1.15,
+      "letterSpacingEm": 0.45
+     },
+     "materialId": null,
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.title.emerge"
+     ],
+     "interactionId": null,
+     "contentRef": "portfolioContent.hero"
+    },
+    {
+     "id": "object.hero.ctaEnter",
+     "type": "plaque",
+     "position": [
+      -2,
+      2.1,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3.4,
+       0.7,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.ctaEnter",
+     "contentRef": "portfolioContent.hero.primaryCta"
+    },
+    {
+     "id": "object.hero.ctaConnect",
+     "type": "plaque",
+     "position": [
+      2,
+      2.1,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.8,
+       0.7,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.ctaConnect",
+     "contentRef": "portfolioContent.hero.secondaryCta"
+    },
+    {
+     "id": "object.hero.sofa",
+     "type": "furniture",
+     "position": [
+      -10,
+      0,
+      -2
+     ],
+     "rotationDeg": [
+      0,
+      35,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.plaque",
+     "modelAssetRef": "asset.model.sofa",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.hero.kiosk",
+     "type": "console",
+     "position": [
+      9.5,
+      0,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      -30,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.kioskMap"
+    },
+    {
+     "id": "object.hero.plants",
+     "type": "foreground",
+     "position": [
+      -11,
+      0,
+      8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.kelp",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.hero",
+   "audioZoneId": "audio.zone.hero"
+  },
+  {
+   "id": "scene.about",
+   "name": "Coral Garden",
+   "order": 1,
+   "worldOrigin": [
+    0,
+    -12,
+    -130
+   ],
+   "referenceImage": "reference screenshot 2",
+   "scrollRange": [
+    0.18,
+    0.3
+   ],
+   "contentRef": "portfolioContent.about",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.about.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.about.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#084673",
+    "density": 0.014
+   },
+   "keyLightColor": "#7FE6FF",
+   "speciesIds": [
+    "species.tropical",
+    "species.clownfish",
+    "species.manta",
+    "species.turtle"
+   ],
+   "objects": [
+    {
+     "id": "object.about.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.titlePlaque",
+     "type": "plaque",
+     "position": [
+      0,
+      6.6,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       8,
+       2.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "portfolioContent.about"
+    },
+    {
+     "id": "object.about.pedestal1",
+     "type": "pedestal",
+     "position": [
+      -7.2,
+      0.2,
+      -4.0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.1,
+      "heightM": 0.4
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.coral1",
+     "type": "heroCoral",
+     "position": [
+      -7.2,
+      0.4,
+      -4.0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null,
+     "accent": "#FF8A5B"
+    },
+    {
+     "id": "object.about.card1",
+     "type": "plaque",
+     "position": [
+      -7.2,
+      2.8,
+      -4.7
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.6,
+       3.0,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "about.a1"
+    },
+    {
+     "id": "object.about.pedestal2",
+     "type": "pedestal",
+     "position": [
+      -3.6,
+      0.2,
+      -4.8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.1,
+      "heightM": 0.4
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.coral2",
+     "type": "heroCoral",
+     "position": [
+      -3.6,
+      0.4,
+      -4.8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null,
+     "accent": "#AE7BF2"
+    },
+    {
+     "id": "object.about.card2",
+     "type": "plaque",
+     "position": [
+      -3.6,
+      2.8,
+      -5.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.6,
+       3.0,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "about.a2"
+    },
+    {
+     "id": "object.about.pedestal3",
+     "type": "pedestal",
+     "position": [
+      0.0,
+      0.2,
+      -5.6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.1,
+      "heightM": 0.4
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.coral3",
+     "type": "heroCoral",
+     "position": [
+      0.0,
+      0.4,
+      -5.6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null,
+     "accent": "#5DC9EA"
+    },
+    {
+     "id": "object.about.card3",
+     "type": "plaque",
+     "position": [
+      0.0,
+      2.8,
+      -6.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.6,
+       3.0,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "about.a3"
+    },
+    {
+     "id": "object.about.pedestal4",
+     "type": "pedestal",
+     "position": [
+      3.6,
+      0.2,
+      -4.8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.1,
+      "heightM": 0.4
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.coral4",
+     "type": "heroCoral",
+     "position": [
+      3.6,
+      0.4,
+      -4.8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null,
+     "accent": "#EF74BF"
+    },
+    {
+     "id": "object.about.card4",
+     "type": "plaque",
+     "position": [
+      3.6,
+      2.8,
+      -5.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.6,
+       3.0,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "about.a4"
+    },
+    {
+     "id": "object.about.pedestal5",
+     "type": "pedestal",
+     "position": [
+      7.2,
+      0.2,
+      -4.0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.1,
+      "heightM": 0.4
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.about.coral5",
+     "type": "heroCoral",
+     "position": [
+      7.2,
+      0.4,
+      -4.0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null,
+     "accent": "#FDDE67"
+    },
+    {
+     "id": "object.about.card5",
+     "type": "plaque",
+     "position": [
+      7.2,
+      2.8,
+      -4.7
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.6,
+       3.0,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "about.a5"
+    },
+    {
+     "id": "object.about.kelp",
+     "type": "foreground",
+     "position": [
+      -11,
+      0,
+      6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.kelp",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.about",
+   "audioZoneId": "audio.zone.about"
+  },
+  {
+   "id": "scene.what",
+   "name": "Cylinder Hall",
+   "order": 2,
+   "worldOrigin": [
+    0,
+    -24,
+    -260
+   ],
+   "referenceImage": "reference screenshot 3",
+   "scrollRange": [
+    0.36,
+    0.48
+   ],
+   "contentRef": "portfolioContent.whatIDo",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.what.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.what.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#082A41",
+    "density": 0.022
+   },
+   "keyLightColor": "#0B78BD",
+   "speciesIds": [
+    "species.jellyfish",
+    "species.manta",
+    "species.betta",
+    "species.octopus"
+   ],
+   "objects": [
+    {
+     "id": "object.what.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tank.w1",
+     "type": "cylinderTank",
+     "position": [
+      -8.5,
+      0,
+      -2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.53,
+      "heightM": 6.2,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.areaSelect",
+     "contentRef": "do.w1",
+     "tankId": "tank.w1",
+     "accent": "#5DC9EA"
+    },
+    {
+     "id": "object.what.plaque1",
+     "type": "plaque",
+     "position": [
+      -8.5,
+      1.1,
+      -0.30000000000000004
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "do.w1"
+    },
+    {
+     "id": "object.tank.w2",
+     "type": "cylinderTank",
+     "position": [
+      -3.2,
+      0,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.53,
+      "heightM": 6.2,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.areaSelect",
+     "contentRef": "do.w2",
+     "tankId": "tank.w2",
+     "accent": "#0B78BD"
+    },
+    {
+     "id": "object.what.plaque2",
+     "type": "plaque",
+     "position": [
+      -3.2,
+      1.1,
+      -4.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "do.w2"
+    },
+    {
+     "id": "object.tank.w3",
+     "type": "cylinderTank",
+     "position": [
+      3.2,
+      0,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.53,
+      "heightM": 6.2,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.areaSelect",
+     "contentRef": "do.w3",
+     "tankId": "tank.w3",
+     "accent": "#EF74BF"
+    },
+    {
+     "id": "object.what.plaque3",
+     "type": "plaque",
+     "position": [
+      3.2,
+      1.1,
+      -4.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "do.w3"
+    },
+    {
+     "id": "object.tank.w4",
+     "type": "cylinderTank",
+     "position": [
+      8.5,
+      0,
+      -2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.53,
+      "heightM": 6.2,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.areaSelect",
+     "contentRef": "do.w4",
+     "tankId": "tank.w4",
+     "accent": "#E8B978"
+    },
+    {
+     "id": "object.what.plaque4",
+     "type": "plaque",
+     "position": [
+      8.5,
+      1.1,
+      -0.30000000000000004
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "do.w4"
+    },
+    {
+     "id": "object.what.station",
+     "type": "diorama",
+     "position": [
+      -3.2,
+      1.0,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.station",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.puzzleCube",
+     "type": "diorama",
+     "position": [
+      8.2,
+      2.0,
+      -1.4
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "geometry": null,
+     "materialId": "material.gold",
+     "modelAssetRef": "asset.model.puzzleCube",
+     "animationIds": [
+      "anim.cube.rotate"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.what.title",
+     "type": "plaque",
+     "position": [
+      0,
+      7.4,
+      -8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       7,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "portfolioContent.whatIDo.title"
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.what",
+   "audioZoneId": "audio.zone.what"
+  },
+  {
+   "id": "scene.projects",
+   "name": "Exhibit Gallery",
+   "order": 3,
+   "worldOrigin": [
+    0,
+    -36,
+    -390
+   ],
+   "referenceImage": "reference screenshot 4",
+   "scrollRange": [
+    0.54,
+    0.72
+   ],
+   "contentRef": "portfolioContent.projects",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.projects.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.projects.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#063651",
+    "density": 0.02
+   },
+   "keyLightColor": "#5DC9EA",
+   "speciesIds": [
+    "species.shark",
+    "species.tropical"
+   ],
+   "objects": [
+    {
+     "id": "object.projects.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tank.p01",
+     "type": "cylinderTank",
+     "position": [
+      -9.71,
+      0,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p01",
+     "tankId": "tank.p01",
+     "accent": "#5DC9EA"
+    },
+    {
+     "id": "object.projects.cap1",
+     "type": "plaque",
+     "position": [
+      -9.71,
+      6.1,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      62.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p01"
+    },
+    {
+     "id": "object.projects.console1",
+     "type": "console",
+     "position": [
+      -7.57,
+      0,
+      -1.02
+     ],
+     "rotationDeg": [
+      0,
+      62.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.tank.p02",
+     "type": "cylinderTank",
+     "position": [
+      -6.65,
+      0,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p02",
+     "tankId": "tank.p02",
+     "accent": "#FE4B54"
+    },
+    {
+     "id": "object.projects.cap2",
+     "type": "plaque",
+     "position": [
+      -6.65,
+      6.1,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      37.2,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p02"
+    },
+    {
+     "id": "object.projects.console2",
+     "type": "console",
+     "position": [
+      -5.19,
+      0,
+      -3.83
+     ],
+     "rotationDeg": [
+      0,
+      37.2,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.tank.p03",
+     "type": "cylinderTank",
+     "position": [
+      -2.36,
+      0,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p03",
+     "tankId": "tank.p03",
+     "accent": "#C23040"
+    },
+    {
+     "id": "object.projects.cap3",
+     "type": "plaque",
+     "position": [
+      -2.36,
+      6.1,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      12.399999999999999,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p03"
+    },
+    {
+     "id": "object.projects.console3",
+     "type": "console",
+     "position": [
+      -1.84,
+      0,
+      -5.38
+     ],
+     "rotationDeg": [
+      0,
+      12.399999999999999,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.tank.p04",
+     "type": "cylinderTank",
+     "position": [
+      2.36,
+      0,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p04",
+     "tankId": "tank.p04",
+     "accent": "#E8B978"
+    },
+    {
+     "id": "object.projects.cap4",
+     "type": "plaque",
+     "position": [
+      2.36,
+      6.1,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      -12.400000000000006,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p04"
+    },
+    {
+     "id": "object.projects.console4",
+     "type": "console",
+     "position": [
+      1.84,
+      0,
+      -5.38
+     ],
+     "rotationDeg": [
+      0,
+      -12.400000000000006,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.tank.p05",
+     "type": "cylinderTank",
+     "position": [
+      6.65,
+      0,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p05",
+     "tankId": "tank.p05",
+     "accent": "#0B78BD"
+    },
+    {
+     "id": "object.projects.cap5",
+     "type": "plaque",
+     "position": [
+      6.65,
+      6.1,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      -37.2,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p05"
+    },
+    {
+     "id": "object.projects.console5",
+     "type": "console",
+     "position": [
+      5.19,
+      0,
+      -3.83
+     ],
+     "rotationDeg": [
+      0,
+      -37.2,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.tank.p06",
+     "type": "cylinderTank",
+     "position": [
+      9.71,
+      0,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.6800000000000002,
+      "heightM": 5.4,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect",
+     "contentRef": "exhibit.p06",
+     "tankId": "tank.p06",
+     "accent": "#4FE0C0"
+    },
+    {
+     "id": "object.projects.cap6",
+     "type": "plaque",
+     "position": [
+      9.71,
+      6.1,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      -62.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       3,
+       1.4,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "exhibit.p06"
+    },
+    {
+     "id": "object.projects.console6",
+     "type": "console",
+     "position": [
+      7.57,
+      0,
+      -1.02
+     ],
+     "rotationDeg": [
+      0,
+      -62.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.metal",
+     "modelAssetRef": "asset.model.kiosk",
+     "animationIds": [],
+     "interactionId": "int.exhibitSelect"
+    },
+    {
+     "id": "object.projects.brain",
+     "type": "diorama",
+     "position": [
+      -9.71,
+      1.6,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.frost",
+     "modelAssetRef": "asset.model.brain",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.cinema",
+     "type": "diorama",
+     "position": [
+      -2.36,
+      1.6,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.frost",
+     "modelAssetRef": "asset.model.cinema",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.filmReels",
+     "type": "diorama",
+     "position": [
+      -2.36,
+      1.6,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.frost",
+     "modelAssetRef": "asset.model.cinema",
+     "animationIds": [
+      "anim.reel.spin"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.dancer",
+     "type": "diorama",
+     "position": [
+      2.36,
+      1.6,
+      -7.74
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.gold",
+     "modelAssetRef": "asset.model.dancer",
+     "animationIds": [
+      "anim.dancer.turn"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.desktop",
+     "type": "diorama",
+     "position": [
+      6.65,
+      1.6,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.frost",
+     "modelAssetRef": "asset.model.desktop",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.habitats",
+     "type": "diorama",
+     "position": [
+      9.71,
+      1.6,
+      -2.16
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "geometry": null,
+     "materialId": "material.frost",
+     "modelAssetRef": "asset.model.habitats",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.projects.fraudShark",
+     "type": "heroCreature",
+     "position": [
+      -6.65,
+      2.4,
+      -5.76
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.55,
+      0.55,
+      0.55
+     ],
+     "geometry": null,
+     "materialId": null,
+     "modelAssetRef": "asset.model.shark",
+     "animationIds": [
+      "anim.shark.tail",
+      "anim.fraud.sharkPass"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.medallion",
+     "type": "floorMedallion",
+     "position": [
+      0,
+      0.03,
+      3
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "ring",
+      "innerRadiusM": 3.0,
+      "outerRadiusM": 3.15
+     },
+     "materialId": "material.gold",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.medallion.glow"
+     ],
+     "interactionId": null,
+     "contentRef": "portfolioContent.projects"
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.projects",
+   "audioZoneId": "audio.zone.projects"
+  },
+  {
+   "id": "scene.tech",
+   "name": "Jellyfish Chamber",
+   "order": 4,
+   "worldOrigin": [
+    0,
+    -48,
+    -520
+   ],
+   "referenceImage": "reference screenshot 5",
+   "scrollRange": [
+    0.78,
+    0.89
+   ],
+   "contentRef": "portfolioContent.technologyStack",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.tech.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.tech.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#12163A",
+    "density": 0.026
+   },
+   "keyLightColor": "#AE7BF2",
+   "speciesIds": [
+    "species.jellyfish"
+   ],
+   "objects": [
+    {
+     "id": "object.tech.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.tech.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.tank.t1",
+     "type": "cylinderTank",
+     "position": [
+      -10,
+      0,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t1",
+     "tankId": "tank.t1",
+     "accent": "#5DC9EA"
+    },
+    {
+     "id": "object.tech.plaque1",
+     "type": "plaque",
+     "position": [
+      -10,
+      2.2,
+      1.45
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t1"
+    },
+    {
+     "id": "object.tank.t2",
+     "type": "cylinderTank",
+     "position": [
+      -6.8,
+      0,
+      -3.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t2",
+     "tankId": "tank.t2",
+     "accent": "#AE7BF2"
+    },
+    {
+     "id": "object.tech.plaque2",
+     "type": "plaque",
+     "position": [
+      -6.8,
+      2.2,
+      -2.05
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t2"
+    },
+    {
+     "id": "object.tank.t3",
+     "type": "cylinderTank",
+     "position": [
+      -3.4,
+      0,
+      -6.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t3",
+     "tankId": "tank.t3",
+     "accent": "#7FE6FF"
+    },
+    {
+     "id": "object.tech.plaque3",
+     "type": "plaque",
+     "position": [
+      -3.4,
+      2.2,
+      -5.05
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t3"
+    },
+    {
+     "id": "object.tank.t4",
+     "type": "cylinderTank",
+     "position": [
+      3.4,
+      0,
+      -6.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t4",
+     "tankId": "tank.t4",
+     "accent": "#EF74BF"
+    },
+    {
+     "id": "object.tech.plaque4",
+     "type": "plaque",
+     "position": [
+      3.4,
+      2.2,
+      -5.05
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t4"
+    },
+    {
+     "id": "object.tank.t5",
+     "type": "cylinderTank",
+     "position": [
+      6.8,
+      0,
+      -3.5
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t5",
+     "tankId": "tank.t5",
+     "accent": "#4FE0C0"
+    },
+    {
+     "id": "object.tech.plaque5",
+     "type": "plaque",
+     "position": [
+      6.8,
+      2.2,
+      -2.05
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t5"
+    },
+    {
+     "id": "object.tank.t6",
+     "type": "cylinderTank",
+     "position": [
+      10,
+      0,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinder",
+      "radiusM": 1.33,
+      "heightM": 6.0,
+      "openEnded": true,
+      "capsAndPlinthMaterialId": "material.metal"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": "int.techSelect",
+     "contentRef": "tech.t6",
+     "tankId": "tank.t6",
+     "accent": "#AE7BF2"
+    },
+    {
+     "id": "object.tech.plaque6",
+     "type": "plaque",
+     "position": [
+      10,
+      2.2,
+      1.45
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       2.2,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "tech.t6"
+    },
+    {
+     "id": "object.tech.title",
+     "type": "plaque",
+     "position": [
+      0,
+      7.4,
+      -8
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       8,
+       1.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "portfolioContent.technologyStack.title"
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.tech",
+   "audioZoneId": "audio.zone.tech"
+  },
+  {
+   "id": "scene.contact",
+   "name": "Deepest Point",
+   "order": 5,
+   "worldOrigin": [
+    0,
+    -60,
+    -650
+   ],
+   "referenceImage": "reference screenshot 6",
+   "scrollRange": [
+    0.95,
+    1.0
+   ],
+   "contentRef": "portfolioContent.contact",
+   "dryVolume": {
+    "space": "roomLocal",
+    "min": [
+     -14,
+     0,
+     -10
+    ],
+    "max": [
+     14,
+     9,
+     14
+    ]
+   },
+   "waterVolumes": [
+    {
+     "id": "volume.contact.ocean",
+     "min": [
+      -90,
+      -6,
+      -80
+     ],
+     "max": [
+      90,
+      30,
+      -10.6
+     ]
+    },
+    {
+     "id": "volume.contact.overhead",
+     "min": [
+      -22,
+      9.8,
+      -10.6
+     ],
+     "max": [
+      22,
+      24,
+      16
+     ]
+    }
+   ],
+   "fog": {
+    "type": "exp2",
+    "color": "#031221",
+    "density": 0.028
+   },
+   "keyLightColor": "#3A7898",
+   "speciesIds": [
+    "species.humpback",
+    "species.shark",
+    "species.jellyfish",
+    "species.turtle"
+   ],
+   "objects": [
+    {
+     "id": "object.contact.floor",
+     "type": "floor",
+     "position": [
+      0,
+      0,
+      2
+     ],
+     "rotationDeg": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       28,
+       24
+      ]
+     },
+     "materialId": "material.floor",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.caustics"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.window",
+     "type": "curvedGlass",
+     "position": [
+      0,
+      4.5,
+      -10.3
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "cylinderSegment",
+      "radiusM": 30,
+      "heightM": 9.4,
+      "arcDeg": 56,
+      "concaveTowards": "+Z"
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.dome",
+     "type": "glassDome",
+     "position": [
+      0,
+      9.4,
+      2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "flattenedDome",
+      "radiusM": 15,
+      "heightM": 3.5
+     },
+     "materialId": "material.glass",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.ribs",
+     "type": "architecture",
+     "position": [
+      0,
+      0,
+      -10.2
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "tubeArches",
+      "count": 5,
+      "spanM": 7,
+      "tubeRadiusM": 0.18
+     },
+     "materialId": "material.metal",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.floorLed",
+     "type": "lightStrip",
+     "position": [
+      0,
+      0.02,
+      0
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "splineRibbon",
+      "widthM": 0.06,
+      "points": [
+       [
+        -10,
+        0,
+        12
+       ],
+       [
+        -2,
+        0,
+        6
+       ],
+       [
+        4,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        -7
+       ]
+      ]
+     },
+     "materialId": "material.ledWarm",
+     "modelAssetRef": null,
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.surface",
+     "type": "waterSurface",
+     "position": [
+      0,
+      26,
+      -20
+     ],
+     "rotationDeg": [
+      90,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "plane",
+      "sizeM": [
+       180,
+       120
+      ],
+      "segments": [
+       128,
+       96
+      ]
+     },
+     "materialId": "material.waterSurface",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.water.surface"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.reef",
+     "type": "coralCluster",
+     "position": [
+      0,
+      -1,
+      -15
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 90,
+      "areaM": [
+       50,
+       6
+      ]
+     },
+     "materialId": "material.coral",
+     "modelAssetRef": "asset.model.coralSet",
+     "animationIds": [
+      "anim.coral.sway"
+     ],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.rocks",
+     "type": "rockCluster",
+     "position": [
+      0,
+      -2,
+      -18
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "instancedScatter",
+      "count": 40,
+      "areaM": [
+       60,
+       10
+      ]
+     },
+     "materialId": "material.rock",
+     "modelAssetRef": "asset.model.rockSet",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.message",
+     "type": "plaque",
+     "position": [
+      0,
+      5,
+      -7
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       10,
+       3.6,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.frost",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.plaqueHover",
+     "contentRef": "portfolioContent.contact"
+    },
+    {
+     "id": "object.contact.sofaL",
+     "type": "furniture",
+     "position": [
+      -8.5,
+      0,
+      -3
+     ],
+     "rotationDeg": [
+      0,
+      30,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.plaque",
+     "modelAssetRef": "asset.model.sofa",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.sofaR",
+     "type": "furniture",
+     "position": [
+      8.5,
+      0,
+      -3
+     ],
+     "rotationDeg": [
+      0,
+      -30,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": null,
+     "materialId": "material.plaque",
+     "modelAssetRef": "asset.model.sofa",
+     "animationIds": [],
+     "interactionId": null
+    },
+    {
+     "id": "object.contact.github",
+     "type": "plaque",
+     "position": [
+      -1.9500000000000002,
+      2.2,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       0.9,
+       0.9,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.contactLink",
+     "contentRef": "link.github"
+    },
+    {
+     "id": "object.contact.linkedin",
+     "type": "plaque",
+     "position": [
+      -0.65,
+      2.2,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       0.9,
+       0.9,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.contactLink",
+     "contentRef": "link.linkedin"
+    },
+    {
+     "id": "object.contact.email",
+     "type": "plaque",
+     "position": [
+      0.65,
+      2.2,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       0.9,
+       0.9,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.contactLink",
+     "contentRef": "link.email"
+    },
+    {
+     "id": "object.contact.resume",
+     "type": "plaque",
+     "position": [
+      1.9500000000000002,
+      2.2,
+      -6
+     ],
+     "rotationDeg": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "geometry": {
+      "primitive": "roundedBox",
+      "sizeM": [
+       0.9,
+       0.9,
+       0.08
+      ],
+      "cornerRadiusM": 0.18
+     },
+     "materialId": "material.plaque",
+     "modelAssetRef": null,
+     "animationIds": [
+      "anim.plaque.hover"
+     ],
+     "interactionId": "int.contactLink",
+     "contentRef": "link.resume"
+    }
+   ],
+   "objectSpace": "roomLocal",
+   "cameraShotId": "shot.contact",
+   "audioZoneId": "audio.zone.contact"
+  }
+ ],
+ "projectExhibits": [
+  {
+   "id": "exhibit.p01",
+   "title": "AI Career Copilot",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p01",
+   "accent": "#5DC9EA",
+   "diorama": "glowing neural brain with floating career, skills and checklist panels",
+   "icon": "brain",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  },
+  {
+   "id": "exhibit.p02",
+   "title": "Financial Fraud Intelligence Engine",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p02",
+   "accent": "#FE4B54",
+   "diorama": "shark behind a transaction monitoring interface with candlesticks, alert triangles and network graph",
+   "icon": "shield-alert",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold",
+    "anim.fraud.pulse",
+    "anim.fraud.sharkPass"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  },
+  {
+   "id": "exhibit.p03",
+   "title": "Aadal Archive",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p03",
+   "accent": "#E8B978",
+   "diorama": "golden classical dancer under a carved temple arch with lotus flowers",
+   "icon": "person-standing",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  },
+  {
+   "id": "exhibit.p04",
+   "title": "Kinograph",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p04",
+   "accent": "#C23040",
+   "diorama": "miniature cinema with curtain, projector, film ribbons, countdown screen and red seats",
+   "icon": "film",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  },
+  {
+   "id": "exhibit.p05",
+   "title": "NrityaGlam AI",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p05",
+   "accent": "#AE7BF2",
+   "diorama": "facial landmark guides over a dance makeup study",
+   "icon": "target",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  },
+  {
+   "id": "exhibit.p06",
+   "title": "CSI Chapter Website",
+   "sceneId": "scene.projects",
+   "tankId": "tank.p06",
+   "accent": "#4FE0C0",
+   "diorama": "three domed habitats joined by glowing tubes with small people at desks",
+   "icon": "users",
+   "selectAnimationIds": [
+    "anim.exhibit.popout",
+    "anim.panel.unfold"
+   ],
+   "panelFields": [
+    "title",
+    "summary",
+    "stack",
+    "repoUrl",
+    "demoUrl"
+   ],
+   "contentStatus": "title confirmed; details pending"
+  }
+ ],
+ "interactionSystem": {
+  "raycasting": "R3F pointer events on simplified hit meshes",
+  "interactions": [
+   {
+    "id": "int.plaqueHover",
+    "targets": [
+     "group.plaques"
+    ],
+    "events": [
+     "pointerenter",
+     "focus"
+    ],
+    "action": "highlight plaque",
+    "animationIds": [
+     "anim.plaque.hover"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.ctaEnter",
+    "targets": [
+     "object.hero.ctaEnter"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "scroll to scene.about",
+    "animationIds": [
+     "anim.plaque.hover"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.ctaConnect",
+    "targets": [
+     "object.hero.ctaConnect"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "scroll to scene.contact",
+    "animationIds": [
+     "anim.plaque.hover"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.kioskMap",
+    "targets": [
+     "object.hero.kiosk"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "open navigation map",
+    "animationIds": [
+     "anim.panel.unfold"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.areaSelect",
+    "targets": [
+     "tank.w1",
+     "tank.w2",
+     "tank.w3",
+     "tank.w4"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "focus tank and show area title",
+    "animationIds": [
+     "anim.panel.unfold"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.exhibitSelect",
+    "targets": [
+     "tank.p01",
+     "tank.p02",
+     "tank.p03",
+     "tank.p04",
+     "tank.p05",
+     "tank.p06"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "focus exhibit and open panel",
+    "animationIds": [
+     "anim.exhibit.popout",
+     "anim.panel.unfold"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.techSelect",
+    "targets": [
+     "tank.t1",
+     "tank.t2",
+     "tank.t3",
+     "tank.t4",
+     "tank.t5",
+     "tank.t6"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "select jellyfish, orbit category icons, open panel",
+    "animationIds": [
+     "anim.jelly.select",
+     "anim.panel.unfold"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   },
+   {
+    "id": "int.contactLink",
+    "targets": [
+     "object.contact.github",
+     "object.contact.linkedin",
+     "object.contact.email",
+     "object.contact.resume"
+    ],
+    "events": [
+     "click"
+    ],
+    "action": "open the matching link in a new tab; hidden while url is null",
+    "animationIds": [
+     "anim.plaque.hover"
+    ],
+    "keyboard": "Tab to focus, Enter or Space to activate, Escape to close",
+    "touch": "tap",
+    "hitAreaMinPx": 44,
+    "cursor": "pointer"
+   }
+  ],
+  "selectionRule": "one selection at a time; scrolling more than 0.02 dismisses it",
+  "infoPanel": {
+   "id": "object.infoPanel",
+   "render": "DOM dialog positioned from the 3D anchor",
+   "materialStyle": "frosted glass"
+  }
+ },
+ "transitionSystem": {
+  "transitions": [
+   {
+    "id": "transition.hero_about",
+    "from": "scene.hero",
+    "to": "scene.about",
+    "scrollRange": [
+     0.12,
+     0.18
+    ],
+    "type": "glassTunnelDescent",
+    "cameraPathWorld": [
+     [
+      0,
+      3.05,
+      12.69
+     ],
+     [
+      0,
+      3.5,
+      -4
+     ],
+     [
+      0,
+      1,
+      -60
+     ],
+     [
+      0,
+      -8.6,
+      -85
+     ],
+     [
+      0,
+      -8.55,
+      -117
+     ]
+    ],
+    "doorway": {
+     "description": "window section of the departing room irises open into a sealed glass tunnel, so the camera stays dry",
+     "openSec": 1.2,
+     "radiusM": 3.2
+    },
+    "tunnelRadiusM": 3.2,
+    "fogBlend": "linear between scene fog values",
+    "audioCrossfadeSec": 2.0,
+    "preloadSceneAtProgress": 0.08,
+    "easing": "power2.inOut",
+    "reverses": true
+   },
+   {
+    "id": "transition.about_what",
+    "from": "scene.about",
+    "to": "scene.what",
+    "scrollRange": [
+     0.3,
+     0.36
+    ],
+    "type": "glassTunnelDescent",
+    "cameraPathWorld": [
+     [
+      0,
+      -8.55,
+      -117.11
+     ],
+     [
+      0,
+      -8.4,
+      -134
+     ],
+     [
+      0,
+      -11,
+      -190
+     ],
+     [
+      0,
+      -21,
+      -215
+     ],
+     [
+      0,
+      -21.55,
+      -246.7
+     ]
+    ],
+    "doorway": {
+     "description": "window section of the departing room irises open into a sealed glass tunnel, so the camera stays dry",
+     "openSec": 1.2,
+     "radiusM": 3.2
+    },
+    "tunnelRadiusM": 3.2,
+    "fogBlend": "linear between scene fog values",
+    "audioCrossfadeSec": 2.0,
+    "preloadSceneAtProgress": 0.26,
+    "easing": "power2.inOut",
+    "reverses": true
+   },
+   {
+    "id": "transition.what_projects",
+    "from": "scene.what",
+    "to": "scene.projects",
+    "scrollRange": [
+     0.48,
+     0.54
+    ],
+    "type": "glassTunnelDescent",
+    "cameraPathWorld": [
+     [
+      0,
+      -21.55,
+      -246.81
+     ],
+     [
+      0,
+      -20.6,
+      -264
+     ],
+     [
+      0,
+      -23,
+      -320
+     ],
+     [
+      0,
+      -32.4,
+      -345
+     ],
+     [
+      0,
+      -31.55,
+      -376.6
+     ]
+    ],
+    "doorway": {
+     "description": "window section of the departing room irises open into a sealed glass tunnel, so the camera stays dry",
+     "openSec": 1.2,
+     "radiusM": 3.2
+    },
+    "tunnelRadiusM": 3.2,
+    "fogBlend": "linear between scene fog values",
+    "audioCrossfadeSec": 2.0,
+    "preloadSceneAtProgress": 0.44,
+    "easing": "power2.inOut",
+    "reverses": true
+   },
+   {
+    "id": "transition.projects_tech",
+    "from": "scene.projects",
+    "to": "scene.tech",
+    "scrollRange": [
+     0.72,
+     0.78
+    ],
+    "type": "glassTunnelDescent",
+    "cameraPathWorld": [
+     [
+      0,
+      -31.55,
+      -376.71
+     ],
+     [
+      0,
+      -32.2,
+      -394
+     ],
+     [
+      0,
+      -35,
+      -450
+     ],
+     [
+      0,
+      -45,
+      -475
+     ],
+     [
+      0,
+      -45.15,
+      -506.5
+     ]
+    ],
+    "doorway": {
+     "description": "window section of the departing room irises open into a sealed glass tunnel, so the camera stays dry",
+     "openSec": 1.2,
+     "radiusM": 3.2
+    },
+    "tunnelRadiusM": 3.2,
+    "fogBlend": "linear between scene fog values",
+    "audioCrossfadeSec": 2.0,
+    "preloadSceneAtProgress": 0.68,
+    "easing": "power2.inOut",
+    "reverses": true
+   },
+   {
+    "id": "transition.tech_contact",
+    "from": "scene.tech",
+    "to": "scene.contact",
+    "scrollRange": [
+     0.89,
+     0.95
+    ],
+    "type": "glassTunnelDescent",
+    "cameraPathWorld": [
+     [
+      0,
+      -45.15,
+      -506.61
+     ],
+     [
+      0,
+      -44.6,
+      -524
+     ],
+     [
+      0,
+      -47,
+      -580
+     ],
+     [
+      0,
+      -56.6,
+      -605
+     ],
+     [
+      0,
+      -56.2,
+      -637
+     ]
+    ],
+    "doorway": {
+     "description": "window section of the departing room irises open into a sealed glass tunnel, so the camera stays dry",
+     "openSec": 1.2,
+     "radiusM": 3.2
+    },
+    "tunnelRadiusM": 3.2,
+    "fogBlend": "linear between scene fog values",
+    "audioCrossfadeSec": 2.0,
+    "preloadSceneAtProgress": 0.85,
+    "easing": "power2.inOut",
+    "reverses": true
+   }
+  ],
+  "modeSwitchSec": 2.0,
+  "modeSwitchEasing": "sine.inOut"
+ },
+ "atmosphereModes": [
+  {
+   "id": "mode.day",
+   "label": "Daylight Reef",
+   "fogDensityMultiplier": 1.0,
+   "exposure": 1.05,
+   "emissiveMultiplier": 1.0,
+   "saturation": 1.0,
+   "creatureSpeedMultiplier": 1.0,
+   "notes": "default"
+  },
+  {
+   "id": "mode.midnight",
+   "label": "Bioluminescent Night",
+   "fogDensityMultiplier": 1.2,
+   "exposure": 0.8,
+   "emissiveMultiplier": 1.6,
+   "saturation": 1.1,
+   "creatureSpeedMultiplier": 0.85,
+   "notes": "surface light dimmed to 0.3"
+  },
+  {
+   "id": "mode.abyss",
+   "label": "Abyss (horror)",
+   "fogDensityMultiplier": 1.5,
+   "exposure": 0.6,
+   "emissiveMultiplier": 0.7,
+   "saturation": 0.55,
+   "creatureSpeedMultiplier": 0.65,
+   "notes": "opt-in only, no jump scares, distant silhouettes"
+  },
+  {
+   "id": "mode.calm",
+   "label": "Calm",
+   "fogDensityMultiplier": 0.9,
+   "exposure": 1.0,
+   "emissiveMultiplier": 0.8,
+   "saturation": 0.95,
+   "creatureSpeedMultiplier": 0.6,
+   "notes": "no close passes or flashes"
+  }
+ ],
+ "navigationSystem": {
+  "items": [
+   {
+    "id": "nav.hero",
+    "label": "Hero",
+    "sceneId": "scene.hero",
+    "scrollTo": 0.06,
+    "hash": "#hero"
+   },
+   {
+    "id": "nav.about",
+    "label": "About",
+    "sceneId": "scene.about",
+    "scrollTo": 0.24,
+    "hash": "#about"
+   },
+   {
+    "id": "nav.what",
+    "label": "Experience",
+    "sceneId": "scene.what",
+    "scrollTo": 0.42,
+    "hash": "#what"
+   },
+   {
+    "id": "nav.projects",
+    "label": "Projects",
+    "sceneId": "scene.projects",
+    "scrollTo": 0.63,
+    "hash": "#projects"
+   },
+   {
+    "id": "nav.tech",
+    "label": "Skills",
+    "sceneId": "scene.tech",
+    "scrollTo": 0.835,
+    "hash": "#tech"
+   },
+   {
+    "id": "nav.contact",
+    "label": "Connect",
+    "sceneId": "scene.contact",
+    "scrollTo": 0.975,
+    "hash": "#contact"
+   }
+  ],
+  "ui": "slim depth gauge at the right edge with six markers",
+  "controls": [
+   "sound toggle",
+   "atmosphere mode",
+   "pause motion",
+   "recruiter mode"
+  ],
+  "jumpTransition": {
+   "beyondOneRoom": "0.4 s fade to fog, reposition, fade in",
+   "durationSec": 1.6,
+   "easing": "power2.inOut"
+  }
+ },
+ "loadingExperience": {
+  "sequence": [
+   {
+    "step": 1,
+    "description": "server-rendered name and recruiter link appear immediately",
+    "durationSec": 0
+   },
+   {
+    "step": 2,
+    "description": "dark water with a gold progress ring driven by real loaded bytes",
+    "durationSec": "until hero assets are ready"
+   },
+   {
+    "step": 3,
+    "description": "light rays ignite, fish scatter past, title rises",
+    "durationSec": 2.4
+   }
+  ],
+  "heroBudgetMB": 6,
+  "skipAfterSec": 6,
+  "failure": "offer recruiter mode if WebGL is unavailable or loading exceeds 15 s",
+  "soundPrompt": "optional 'dive with sound' button, never blocking"
+ },
+ "responsiveBehaviour": {
+  "breakpointsPx": {
+   "mobile": 767,
+   "tablet": 1199
+  },
+  "desktop": {
+   "layout": "full room compositions"
+  },
+  "tablet": {
+   "layout": "tank arcs tightened to 75% width",
+   "fishCount": 130
+  },
+  "mobile": {
+   "layout": "portrait camera visits one tank or card at a time by horizontal swipe",
+   "fishCount": 70,
+   "particlesMultiplier": 0.35,
+   "postprocessing": "bloom only",
+   "glass": "no transmission"
+  }
+ },
+ "accessibility": {
+  "reducedMotion": {
+   "query": "prefers-reduced-motion",
+   "behaviour": "camera cuts with 0.3 s fades, no parallax or idle breathing, mode.calm applied; creatures move at 0.3 speed with a visible pause button that stops them"
+  },
+  "semanticDom": "all portfolio content exists as ordered headings, lists and links",
+  "keyboard": "full navigation and selection; visible 2px #7FE6FF focus ring",
+  "contrast": "4.5:1 minimum for text, scrim behind text over bright water",
+  "flashing": "no more than 3 flashes per second",
+  "audio": "off by default",
+  "screenReader": "canvas is aria-hidden; selection changes announced politely",
+  "noWebGL": "recruiter mode"
+ },
+ "performance": {
+  "targetFps": {
+   "desktop": 60,
+   "mobile": 30
+  },
+  "perFrameBudget": {
+   "desktopTriangles": 900000,
+   "mobileTriangles": 300000,
+   "desktopDrawCalls": 180,
+   "mobileDrawCalls": 90
+  },
+  "maxDpr": {
+   "desktop": 1.75,
+   "mobile": 1.25
+  },
+  "tiers": "drei PerformanceMonitor steps down in order: depth of field, transmission, shadows, particle count, fish count, DPR",
+  "loading": "mount the current and adjacent rooms only; dispose others",
+  "instancing": [
+   "species.tropical",
+   "species.jellyfish",
+   "coral",
+   "rocks",
+   "particles"
+  ],
+  "offscreen": "stop rendering when the tab is hidden",
+  "coreWebVitals": {
+   "lcpSec": 2.5,
+   "cls": 0.1,
+   "inpMs": 200
+  }
+ },
+ "recruiterMode": {
+  "purpose": "read everything in under a minute",
+  "entry": [
+   "persistent button",
+   "?view=recruiter",
+   "automatic offer on load failure"
+  ],
+  "layout": "single fast HTML page: identity, projects, what I do, technology, principles, contact",
+  "rules": [
+   "no WebGL download",
+   "no audio",
+   "printable",
+   "same portfolioContent source"
+  ],
+  "maxTransferKB": 250
+ },
+ "implementationPhases": [
+  {
+   "phase": 1,
+   "name": "Foundation",
+   "deliverables": "project setup, typed spec loader, content, recruiter mode",
+   "exitCheck": "all content readable without WebGL"
+  },
+  {
+   "phase": 2,
+   "name": "World and camera",
+   "deliverables": "rooms, volumes, scroll rail, tunnels with stand-in geometry",
+   "exitCheck": "full descent forward and backward with no clipping"
+  },
+  {
+   "phase": 3,
+   "name": "Hero",
+   "deliverables": "glass, water, caustics, title, whale, one fish school",
+   "exitCheck": "60 fps on a mid-range laptop"
+  },
+  {
+   "phase": 4,
+   "name": "Marine life",
+   "deliverables": "all species, paths, boids, containment",
+   "exitCheck": "10 minute soak with no creature outside its volume"
+  },
+  {
+   "phase": 5,
+   "name": "Exhibits",
+   "deliverables": "tanks, dioramas, selection, panels",
+   "exitCheck": "every interaction works by mouse, touch and keyboard"
+  },
+  {
+   "phase": 6,
+   "name": "Atmosphere",
+   "deliverables": "modes, audio, loading",
+   "exitCheck": "sound stays off until enabled"
+  },
+  {
+   "phase": 7,
+   "name": "Hardening",
+   "deliverables": "responsive, accessibility, performance tiers, real assets",
+   "exitCheck": "acceptance criteria pass"
+  }
+ ],
+ "acceptanceCriteria": [
+  {
+   "id": "ac.01",
+   "criterion": "Scroll moves the camera continuously through all six rooms and reverses cleanly"
+  },
+  {
+   "id": "ac.02",
+   "criterion": "Every creature keeps moving when scroll, camera and pointer are idle"
+  },
+  {
+   "id": "ac.03",
+   "criterion": "No creature crosses glass, walls, floors or dry volumes"
+  },
+  {
+   "id": "ac.04",
+   "criterion": "The whale loop is at least 140 s with no visible reset"
+  },
+  {
+   "id": "ac.05",
+   "criterion": "Each of the six project exhibits opens, closes and is keyboard reachable"
+  },
+  {
+   "id": "ac.06",
+   "criterion": "Fraud exhibit shows a red pulse and one shark pass behind the interface"
+  },
+  {
+   "id": "ac.07",
+   "criterion": "Selected jellyfish approaches, glows, orbits icons and returns"
+  },
+  {
+   "id": "ac.08",
+   "criterion": "Frame-rate targets are met on reference desktop and mobile devices"
+  },
+  {
+   "id": "ac.09",
+   "criterion": "Reduced motion and pause control work"
+  },
+  {
+   "id": "ac.10",
+   "criterion": "Recruiter mode shows all content without WebGL"
+  },
+  {
+   "id": "ac.11",
+   "criterion": "No invented project details, links or asset URLs appear"
+  }
+ ]
+}

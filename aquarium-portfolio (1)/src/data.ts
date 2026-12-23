@@ -1,0 +1,13 @@
+import raw from './spec.json';
+export const spec = raw as any;
+export const content = spec.portfolioContent;
+export const scenes: any[] = spec.scenes;
+export const species: Record<string, any> = Object.fromEntries(spec.marineLifeSystem.species.map((s: any) => [s.speciesId, s]));
+export const paths: Record<string, any> = Object.fromEntries(spec.marineLifeSystem.paths.map((p: any) => [p.id, p]));
+export const materials: Record<string, any> = Object.fromEntries(spec.designSystem.materials.map((m: any) => [m.id, m]));
+export const shaders: Record<string, any> = Object.fromEntries(spec.shaderSystem.shaders.map((s: any) => [s.id, s]));
+export const tanks: Record<string, any> = Object.fromEntries(spec.worldConfiguration.tanks.map((t: any) => [t.id, t]));
+export const modes: any[] = spec.atmosphereModes;
+export const nav: any[] = spec.navigationSystem.items;
+const items = [...content.about.principles, ...content.whatIDo.areas, ...content.projects.items, ...content.technologyStack.categories, ...content.contact.links];
+export const byId: Record<string, any> = Object.fromEntries(items.map((i: any) => [i.id, i]));
