@@ -264,8 +264,8 @@ export function Label({
       anchorY={anchorY}
       lineHeight={lineHeight}
       renderOrder={renderOrder}
-      outlineWidth={glow > 0 ? size * 0.08 : 0}
-      outlineBlur={glow > 0 ? size * 0.5 : 0}
+      outlineWidth={glow > 0 ? size * 0.035 : 0}
+      outlineBlur={glow > 0 ? size * 0.14 : 0}
       outlineColor={TEXT.cyan}
       outlineOpacity={glow}
     >

@@ -46,7 +46,7 @@ export default function Director() {
     fogColor.lerp(live.fogTint, live.fogTintAmount);
     const fog = scene.fog as THREE.FogExp2;
     fog.color.copy(fogColor);
-    fog.density = density * live.fogMul;
+    fog.density = density * live.fogMul * 0.72;
     (scene.background as THREE.Color).copy(fogColor).multiplyScalar(0.9);
     U.uFogColor.value.copy(fogColor);
 

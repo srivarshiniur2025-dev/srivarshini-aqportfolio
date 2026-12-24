@@ -45,7 +45,7 @@ const WATER_FRAG = /* glsl */ `
     // shafts of light falling from the lit cap
     float rays = pow(snoise(vec3(ang * 3.0, h * 1.2 - uTime * 0.05, uTime * 0.08)) * 0.5 + 0.5, 3.0);
     float cs = causticNet(vec2(ang * 2.0, h * 4.0), uTime * 0.6);
-    vec3 deep = mix(vec3(0.01, 0.05, 0.09), uAccent * 0.35, 0.35 + 0.65 * h);
+    vec3 deep = mix(vec3(0.04, 0.1, 0.14), uAccent * 0.42, 0.4 + 0.6 * h);
     vec3 col = deep + uAccent * (rays * 0.55 * h + cs * 0.18) + uAccent * smoothstep(0.85, 1.0, h) * 0.6;
     col = mix(col, vec3(0.996, 0.294, 0.329) * (0.4 + rays), uRed * 0.65);
     col *= uLight * (0.75 + 0.25 * uEmissive) * (1.0 + uBio * 0.5) * (1.0 - uHorror * 0.5) * (1.0 + uHover * 0.35);

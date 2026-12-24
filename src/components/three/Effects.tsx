@@ -39,7 +39,7 @@ const FRAG = /* glsl */ `
   void mainUv(inout vec2 uv) {
     // gentle refraction of the water column; stronger through tunnel glass
     float w = uWobble * (1.0 + uTunnel * 1.5);
-    uv += vec2(sin(uv.y * 23.0 + uTime * 0.9), cos(uv.x * 19.0 + uTime * 0.7)) * 0.0009 * w;
+    uv += vec2(sin(uv.y * 23.0 + uTime * 0.9), cos(uv.x * 19.0 + uTime * 0.7)) * 0.00035 * w;
     uv += rippleOffset(uv);
   }
 
@@ -47,7 +47,7 @@ const FRAG = /* glsl */ `
     vec2 c = uv - 0.5;
     float edge = dot(c, c);
     // chromatic fringe toward the edges (stronger in abyss mode)
-    float ca = (0.0015 + uHorror * 0.0025) * edge * 4.0;
+    float ca = (0.00045 + uHorror * 0.0012) * edge * 4.0;
     vec3 col = inputColor.rgb;
     col.r = texture2D(inputBuffer, uv + c * ca).r;
     col.b = texture2D(inputBuffer, uv - c * ca).b;
@@ -109,18 +109,18 @@ export default function Effects() {
   });
 
   return (
-    <EffectComposer multisampling={0} enableNormalPass={false}>
+    <EffectComposer multisampling={quality === "high" ? 4 : quality === "medium" ? 2 : 0} enableNormalPass={false}>
       <primitive object={effect} />
       <Bloom
         mipmapBlur
-        intensity={quality === "low" ? 0.5 : 0.7}
-        luminanceThreshold={0.75}
-        luminanceSmoothing={0.2}
-        levels={quality === "low" ? 4 : 6}
+        intensity={quality === "low" ? 0.28 : 0.38}
+        luminanceThreshold={0.86}
+        luminanceSmoothing={0.18}
+        levels={quality === "low" ? 4 : 5}
       />
       <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
-      <Vignette offset={0.28} darkness={0.62} />
-      <Noise opacity={0.035} premultiply blendFunction={BlendFunction.SOFT_LIGHT} />
+      <Vignette offset={0.34} darkness={0.36} />
+      <Noise opacity={0.012} premultiply blendFunction={BlendFunction.SOFT_LIGHT} />
     </EffectComposer>
   );
 }

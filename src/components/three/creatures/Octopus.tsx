@@ -84,7 +84,7 @@ const ARM_VERTEX = /* glsl */ `
   if (sEnd < 1e-4) { T = R * cos(phi0) + vec3(0.0, sin(phi0), 0.0); }
   vec3 side = normalize(vec3(-Rr.z, 0.0, Rr.x));
   vec3 Nn = normalize(cross(side, T));
-  float rad = 0.055 * pow(1.0 - aS, 0.85) + 0.004;
+  float rad = 0.078 * pow(1.0 - aS, 0.85) + 0.006;
   vec3 ring = side * cos(aTh) + Nn * sin(aTh);
   transformed = p + ring * rad;
   objectNormal = ring;
@@ -101,6 +101,8 @@ let cache: {
   skinMat: THREE.Material;
   cubie: THREE.BufferGeometry;
 } | null = null;
+const CACHE_REV = 4;
+let cacheRev = 0;
 
 const SKIN = /* glsl */ `
   float chrom = snoise(vCLocal * 26.0 + uTime * 0.15) * 0.5 + 0.5;
@@ -110,7 +112,8 @@ const SKIN = /* glsl */ `
 `;
 
 function build() {
-  if (cache) return cache;
+  if (cache && cacheRev === CACHE_REV) return cache;
+  cacheRev = CACHE_REV;
   const arms = armGeometry();
   const armMat = patchMaterial(new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: 0.45, metalness: 0.05 }), {
     key: "octoArms",
@@ -131,8 +134,9 @@ function build() {
     fragmentEmissive: /* glsl */ `
       float row2 = fract(vArmS * 46.0);
       float suck2 = smoothstep(0.35, 0.15, abs(row2 - 0.5)) * smoothstep(-0.45, -0.85, vArmTh);
+      totalEmissiveRadiance += mix(vec3(0.72, 0.32, 0.16), vec3(0.9, 0.68, 0.3), uGold) * 0.34;
       totalEmissiveRadiance += vec3(0.68, 0.48, 0.95) * suck2 * uBio * 1.5;
-      totalEmissiveRadiance += vec3(0.91, 0.73, 0.47) * uSolve * 0.12;
+      totalEmissiveRadiance += vec3(0.91, 0.73, 0.47) * uSolve * 0.18;
     `,
   });
   // mantle + head as one lathe
@@ -162,7 +166,8 @@ function build() {
     `,
     fragmentEmissive: /* glsl */ `
       vec3 Vv = normalize(cameraPosition - vCWorld);
-      totalEmissiveRadiance += vec3(0.91, 0.73, 0.47) * pow(1.0 - abs(dot(normalize(vCNormal), Vv)), 3.0) * 0.25;
+      totalEmissiveRadiance += mix(vec3(0.72, 0.32, 0.16), vec3(0.9, 0.68, 0.3), uGold) * 0.38;
+      totalEmissiveRadiance += vec3(0.91, 0.73, 0.47) * pow(1.0 - abs(dot(normalize(vCNormal), Vv)), 3.0) * 0.35;
     `,
   });
   const cubie = new RoundedBoxGeometry(0.105, 0.105, 0.105, 2, 0.014);
@@ -302,26 +307,26 @@ export default function Octopus({ base, selectId, facing = 0 }: { base: [number,
 
   return (
     <group position={base} rotation={[0, facing, 0]}>
-      <mesh geometry={rock} position={[0, 1.25, -0.1]} scale={[1.15, 1, 1.05]}>
-        <meshStandardMaterial color="#3a3f44" roughness={0.9} />
+      <mesh geometry={rock} position={[0, 1.22, -0.28]} scale={[1.2, 1.0, 1.05]}>
+        <meshStandardMaterial color="#7a6a58" roughness={0.82} emissive="#2c2218" emissiveIntensity={0.22} />
       </mesh>
-      <group ref={body} position={[0, 1.78, -0.05]}>
+      <group ref={body} position={[0, 2.05, 0.22]}>
         <mesh geometry={c.arms} material={c.armMat} frustumCulled={false} />
-        <mesh geometry={c.mantle} material={c.skinMat} position={[0, 0.08, -0.04]} />
+        <mesh geometry={c.mantle} material={c.skinMat} position={[0, 0.08, -0.04]} scale={1.7} frustumCulled={false} />
         {[-1, 1].map((s, i) => (
-          <group key={s} ref={(el) => void (eyes.current[i] = el)} position={[s * 0.12, 0.14, 0.08]}>
+          <group key={s} ref={(el) => void (eyes.current[i] = el)} position={[s * 0.16, 0.18, 0.28]}>
             <mesh>
-              <sphereGeometry args={[0.042, 16, 12]} />
-              <meshStandardMaterial color="#e9d8a6" roughness={0.25} emissive="#e8b978" emissiveIntensity={0.15} />
+              <sphereGeometry args={[0.07, 16, 12]} />
+              <meshStandardMaterial color="#f3e2b0" roughness={0.25} emissive="#e8b978" emissiveIntensity={0.45} />
             </mesh>
-            <mesh position={[0, 0, 0.036]} scale={[1, 0.35, 0.4]}>
-              <sphereGeometry args={[0.022, 12, 8]} />
+            <mesh position={[0, 0, 0.05]} scale={[1, 0.35, 0.4]}>
+              <sphereGeometry args={[0.028, 12, 8]} />
               <meshBasicMaterial color="#050505" />
             </mesh>
           </group>
         ))}
       </group>
-      <PuzzleCube position={[0, 1.95, 0.5]} />
+      <PuzzleCube position={[0, 2.18, 0.78]} />
     </group>
   );
 }

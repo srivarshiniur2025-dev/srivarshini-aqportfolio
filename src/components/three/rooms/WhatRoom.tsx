@@ -79,7 +79,8 @@ export default function WhatRoom() {
 
       <Jellies items={W1_JELLIES} renderOrder={RO_TANK.inside} seed={5} />
       <Tank def={tankById("tank.w4")} kind="area" selectId={what.areas[2].id}>
-        <group scale={1.25}>
+        <pointLight position={[0, 3.3, 0.55]} intensity={6.5} distance={5.2} color="#FFD9A0" decay={2} />
+        <group position={[0, -0.22, 0]} scale={1.5}>
           <Octopus base={[0, 0, 0]} selectId={what.areas[2].id} facing={faceCamera(tankById("tank.w4").basePosition[0], tankById("tank.w4").basePosition[2])} />
         </group>
       </Tank>

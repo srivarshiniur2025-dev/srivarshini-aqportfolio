@@ -9,8 +9,16 @@ import World from "./World";
 
 export default function Scene() {
   const isMobile = useApp((s) => s.isMobile);
-  const maxDpr = isMobile ? 1.25 : 1.75;
-  const [dpr, setDpr] = useState(Math.min(maxDpr, typeof window !== "undefined" ? window.devicePixelRatio : 1));
+  const maxDpr = isMobile ? 1.5 : 2;
+  const minDpr = 1;
+  const [dpr, setDpr] = useState(() => {
+    if (typeof window === "undefined") return 1;
+    return Math.min(maxDpr, Math.max(minDpr, window.devicePixelRatio || 1));
+  });
+
+  useEffect(() => {
+    setDpr(Math.min(maxDpr, Math.max(minDpr, window.devicePixelRatio || 1)));
+  }, [maxDpr, minDpr]);
 
   useEffect(() => {
     const onMove = (e: PointerEvent) => {
@@ -32,7 +40,7 @@ export default function Scene() {
     <Canvas
       dpr={dpr}
       shadows={false}
-      gl={{ antialias: false, powerPreference: "high-performance", alpha: false, stencil: false }}
+      gl={{ antialias: true, powerPreference: "high-performance", alpha: false, stencil: false }}
       camera={{ fov: 50, near: 0.1, far: 160, position: [0, 2.6, 12] }}
       onCreated={({ gl, scene }) => {
         gl.setClearColor("#031221");
@@ -48,9 +56,7 @@ export default function Scene() {
           const q = useApp.getState().quality;
           if (q === "high") useApp.getState().set({ quality: "medium" });
           else if (q === "medium") useApp.getState().set({ quality: "low" });
-          setDpr((d) => Math.max(0.75, d - 0.25));
         }}
-        onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.15))}
       />
       <World />
     </Canvas>
